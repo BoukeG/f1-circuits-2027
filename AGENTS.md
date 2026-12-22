@@ -64,6 +64,8 @@ scripts/audit_official.py  Loads each STL (trimesh, process=True), asserts fit/
                        watertight/1-body/flat-z0, refreshes calendar orientation
                        fields, ray-casts the Suzuka crossing gap (>1.0 mm).
 scripts/build_calendar.py  Assembles out/calendar_2027.json from REGISTRY + stats.
+scripts/verify_calendar.py Checks calendar vs the official F1/FIA 2027 announcement
+                       (race dates, weekends, sprints, GP names, weekdays).
 scripts/fetch_flags.py   flagcdn.com/{iso}.svg -> out/flags/ (skips existing).
 scripts/render_official.py  6x4 overview poster -> out/overview_2027.png.
 data/                  Cached inputs + official_orientation.json + official_svg/.
@@ -88,6 +90,7 @@ out/                   Deliverables (STLs, flags/, calendar, poster, stats/).
 python scripts/build_official.py     # STLs + out/stats/*.json + out/build_results.json
 python scripts/build_calendar.py     # out/calendar_2027.json
 python scripts/audit_official.py     # verify STLs; refresh calendar orientation fields
+python scripts/verify_calendar.py    # check dates/sprints vs the official F1 calendar
 python scripts/fetch_flags.py        # out/flags/*.svg
 python scripts/render_official.py    # out/overview_2027.png
 
@@ -99,7 +102,9 @@ python scripts/official_align.py     # re-derive official_orientation.json
 `build_calendar.py` reads `out/stats/`, so run `build_official.py` first.
 `audit_official.py` verifies the STLs and refreshes the calendar's
 scale/footprint/orientation fields, so run it after `build_calendar.py`.
-`make all` does build → calendar → audit → flags → poster.
+`verify_calendar.py` checks every race date, weekend range and sprint flag
+against the official F1/FIA announcement (hard-coded reference table).
+`make all` does build → calendar → audit → verify → flags → poster.
 
 ## Verification gate
 
