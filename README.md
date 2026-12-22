@@ -177,6 +177,11 @@ Build a single circuit by slug: `python scripts/build_official.py spa suzuka`.
 - Official map orientation reference:
   [julesr0y/f1-circuits-svg](https://github.com/julesr0y/f1-circuits-svg).
 - Country flags: [flagcdn.com](https://flagcdn.com) (public domain).
+- Board-concept inspiration: [F1 Calendar – 2024 by RaKa3D on
+  MakerWorld](https://makerworld.com/en/models/110850-f1-calendar-2024#profileId-118490)
+  — a printed-tile F1 season calendar on foam board, with photo-paper flags and
+  checkered curb borders. The track ribbons in this repo are generated
+  independently from open geodata; no files from that model are reused.
 
 This project is not affiliated with or endorsed by Formula 1 or the FIA. Circuit
 names and layouts belong to their respective owners; the models here are
