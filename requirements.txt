@@ -1,0 +1,17 @@
+# Core pipeline (Python 3.11+; developed/tested on 3.14)
+numpy>=2.0
+scipy>=1.11
+shapely>=2.0
+trimesh>=4.0
+networkx>=3.0
+pyproj>=3.6
+Pillow>=10.0
+requests>=2.31
+matplotlib>=3.8
+svgpathtools>=1.6
+
+# Optional — NOT required for the canonical track-ribbon pipeline:
+#   manifold3d  -> only for legacy terrain-mode boolean union (build_mesh.build)
+#   cairosvg    -> only to rasterize reference maps when verifying orientation
+# The structured vector ribbon needs no triangulation library; do not add
+# `triangle` (incompatible with Python 3.14) or `mapbox_earcut`.

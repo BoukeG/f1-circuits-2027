@@ -1,0 +1,947 @@
+[
+  {
+    "round": 1,
+    "circuit": "bahrain",
+    "country": "Bahrain",
+    "grand_prix": "Bahrain Grand Prix",
+    "mode": "track-skyline-vector-ribbon",
+    "orientation": "official-f1-map",
+    "official_rot_deg": 93.25,
+    "official_reflect": false,
+    "scale": "1:8549",
+    "footprint_mm": [
+      143.73,
+      95.0
+    ],
+    "height_mm": [
+      0.0,
+      5.243
+    ],
+    "track_relief_mm": 2.516,
+    "ribbon_width_mm": [
+      4.0,
+      4.0
+    ],
+    "top_slope_deg_p50_p95_max": [
+      0.9,
+      2.4,
+      37.2
+    ],
+    "watertight": true,
+    "bodies": 1,
+    "euler": 0,
+    "volume_cm3": 9.763,
+    "triangles": 20200,
+    "exaggeration": 1.0,
+    "horizontal_edge_fraction_pct": 100.0,
+    "self_crossing": false,
+    "stl": "out/01_bahrain_track.stl",
+    "real_length_km": 5.409
+  },
+  {
+    "round": 2,
+    "circuit": "jeddah",
+    "country": "Saudi Arabia",
+    "grand_prix": "Saudi Arabian Grand Prix",
+    "mode": "track-skyline-vector-ribbon",
+    "orientation": "official-f1-map",
+    "official_rot_deg": 110.79,
+    "official_reflect": false,
+    "scale": "1:16590",
+    "footprint_mm": [
+      150.0,
+      88.37
+    ],
+    "height_mm": [
+      0.0,
+      3.328
+    ],
+    "track_relief_mm": 0.595,
+    "ribbon_width_mm": [
+      4.0,
+      4.0
+    ],
+    "top_slope_deg_p50_p95_max": [
+      0.6,
+      2.3,
+      38.4
+    ],
+    "watertight": true,
+    "bodies": 1,
+    "euler": 0,
+    "volume_cm3": 4.584,
+    "triangles": 10840,
+    "exaggeration": 1.0,
+    "horizontal_edge_fraction_pct": 100.0,
+    "self_crossing": false,
+    "stl": "out/02_jeddah_track.stl",
+    "real_length_km": 6.174
+  },
+  {
+    "round": 3,
+    "circuit": "albert_park",
+    "country": "Australia",
+    "grand_prix": "Australian Grand Prix",
+    "mode": "track-skyline-vector-ribbon",
+    "orientation": "official-f1-map",
+    "official_rot_deg": 44.84,
+    "official_reflect": false,
+    "scale": "1:13498",
+    "footprint_mm": [
+      150.0,
+      75.97
+    ],
+    "height_mm": [
+      0.0,
+      3.413
+    ],
+    "track_relief_mm": 0.619,
+    "ribbon_width_mm": [
+      4.0,
+      4.0
+    ],
+    "top_slope_deg_p50_p95_max": [
+      0.8,
+      3.3,
+      52.9
+    ],
+    "watertight": true,
+    "bodies": 1,
+    "euler": 0,
+    "volume_cm3": 4.791,
+    "triangles": 10880,
+    "exaggeration": 1.0,
+    "horizontal_edge_fraction_pct": 100.0,
+    "self_crossing": false,
+    "stl": "out/03_albert_park_track.stl",
+    "real_length_km": 5.273
+  },
+  {
+    "round": 4,
+    "circuit": "suzuka",
+    "country": "Japan",
+    "grand_prix": "Japanese Grand Prix",
+    "mode": "track-skyline-vector-ribbon",
+    "orientation": "official-f1-map",
+    "official_rot_deg": 0.0,
+    "official_reflect": true,
+    "scale": "1:13542",
+    "footprint_mm": [
+      150.0,
+      79.08
+    ],
+    "height_mm": [
+      0.0,
+      6.083
+    ],
+    "track_relief_mm": 3.178,
+    "ribbon_width_mm": [
+      4.0,
+      4.0
+    ],
+    "top_slope_deg_p50_p95_max": [
+      1.4,
+      5.0,
+      19.6
+    ],
+    "watertight": true,
+    "bodies": 1,
+    "euler": 0,
+    "volume_cm3": 8.273,
+    "triangles": 14104,
+    "exaggeration": 1.0,
+    "horizontal_edge_fraction_pct": 100.0,
+    "self_crossing": true,
+    "stl": "out/04_suzuka_track.stl",
+    "real_length_km": 5.812,
+    "crossing": {
+      "upper_lift_mm": 1.2,
+      "ramp_mm": 25.0,
+      "ray_z_levels": [
+        6.083,
+        4.892,
+        0.0
+      ]
+    }
+  },
+  {
+    "round": 5,
+    "circuit": "shanghai",
+    "country": "China",
+    "grand_prix": "Chinese Grand Prix",
+    "mode": "track-skyline-vector-ribbon",
+    "orientation": "official-f1-map",
+    "official_rot_deg": -123.14,
+    "official_reflect": false,
+    "scale": "1:9416",
+    "footprint_mm": [
+      144.93,
+      95.0
+    ],
+    "height_mm": [
+      0.0,
+      3.33
+    ],
+    "track_relief_mm": 0.484,
+    "ribbon_width_mm": [
+      4.0,
+      4.0
+    ],
+    "top_slope_deg_p50_p95_max": [
+      0.5,
+      1.6,
+      54.5
+    ],
+    "watertight": true,
+    "bodies": 1,
+    "euler": 0,
+    "volume_cm3": 7.157,
+    "triangles": 15312,
+    "exaggeration": 1.0,
+    "horizontal_edge_fraction_pct": 100.0,
+    "self_crossing": false,
+    "stl": "out/05_shanghai_track.stl",
+    "real_length_km": 5.445
+  },
+  {
+    "round": 6,
+    "circuit": "miami",
+    "country": "United States",
+    "grand_prix": "Miami Grand Prix",
+    "mode": "track-skyline-vector-ribbon",
+    "orientation": "official-f1-map",
+    "official_rot_deg": 17.77,
+    "official_reflect": false,
+    "scale": "1:9576",
+    "footprint_mm": [
+      144.35,
+      95.0
+    ],
+    "height_mm": [
+      0.0,
+      2.837
+    ],
+    "track_relief_mm": 0.232,
+    "ribbon_width_mm": [
+      4.0,
+      4.0
+    ],
+    "top_slope_deg_p50_p95_max": [
+      0.1,
+      0.7,
+      9.1
+    ],
+    "watertight": true,
+    "bodies": 1,
+    "euler": 0,
+    "volume_cm3": 6.035,
+    "triangles": 17368,
+    "exaggeration": 1.0,
+    "horizontal_edge_fraction_pct": 100.0,
+    "self_crossing": false,
+    "stl": "out/06_miami_track.stl",
+    "real_length_km": 5.417
+  },
+  {
+    "round": 7,
+    "circuit": "montreal",
+    "country": "Canada",
+    "grand_prix": "Canadian Grand Prix",
+    "mode": "track-skyline-vector-ribbon",
+    "orientation": "official-f1-map",
+    "official_rot_deg": 54.12,
+    "official_reflect": false,
+    "scale": "1:12372",
+    "footprint_mm": [
+      150.0,
+      77.72
+    ],
+    "height_mm": [
+      0.0,
+      3.096
+    ],
+    "track_relief_mm": 0.327,
+    "ribbon_width_mm": [
+      4.0,
+      4.0
+    ],
+    "top_slope_deg_p50_p95_max": [
+      0.1,
+      1.3,
+      22.6
+    ],
+    "watertight": true,
+    "bodies": 1,
+    "euler": 0,
+    "volume_cm3": 4.022,
+    "triangles": 10984,
+    "exaggeration": 1.0,
+    "horizontal_edge_fraction_pct": 100.0,
+    "self_crossing": false,
+    "stl": "out/07_montreal_track.stl",
+    "real_length_km": 4.365
+  },
+  {
+    "round": 8,
+    "circuit": "monaco",
+    "country": "Monaco",
+    "grand_prix": "Monaco Grand Prix",
+    "mode": "track-skyline-vector-ribbon",
+    "orientation": "official-f1-map",
+    "official_rot_deg": -43.5,
+    "official_reflect": false,
+    "scale": "1:7688",
+    "footprint_mm": [
+      150.0,
+      64.26
+    ],
+    "height_mm": [
+      0.0,
+      9.458
+    ],
+    "track_relief_mm": 6.723,
+    "ribbon_width_mm": [
+      4.0,
+      4.0
+    ],
+    "top_slope_deg_p50_p95_max": [
+      3.0,
+      10.6,
+      57.0
+    ],
+    "watertight": true,
+    "bodies": 1,
+    "euler": 0,
+    "volume_cm3": 9.251,
+    "triangles": 13544,
+    "exaggeration": 1.0,
+    "horizontal_edge_fraction_pct": 100.0,
+    "self_crossing": false,
+    "stl": "out/08_monaco_track.stl",
+    "real_length_km": 3.326
+  },
+  {
+    "round": 9,
+    "circuit": "portimao",
+    "country": "Portugal",
+    "grand_prix": "Portuguese Grand Prix",
+    "mode": "track-skyline-vector-ribbon",
+    "orientation": "official-f1-map",
+    "official_rot_deg": 89.98,
+    "official_reflect": false,
+    "scale": "1:7880",
+    "footprint_mm": [
+      150.0,
+      90.36
+    ],
+    "height_mm": [
+      0.0,
+      7.811
+    ],
+    "track_relief_mm": 3.943,
+    "ribbon_width_mm": [
+      4.0,
+      4.0
+    ],
+    "top_slope_deg_p50_p95_max": [
+      1.7,
+      4.7,
+      57.5
+    ],
+    "watertight": true,
+    "bodies": 1,
+    "euler": 0,
+    "volume_cm3": 13.324,
+    "triangles": 19384,
+    "exaggeration": 1.0,
+    "horizontal_edge_fraction_pct": 100.0,
+    "self_crossing": false,
+    "stl": "out/09_portimao_track.stl",
+    "real_length_km": 4.647
+  },
+  {
+    "round": 10,
+    "circuit": "silverstone",
+    "country": "United Kingdom",
+    "grand_prix": "British Grand Prix",
+    "mode": "track-skyline-vector-ribbon",
+    "orientation": "official-f1-map",
+    "official_rot_deg": -91.5,
+    "official_reflect": false,
+    "scale": "1:11738",
+    "footprint_mm": [
+      150.0,
+      91.61
+    ],
+    "height_mm": [
+      0.0,
+      4.166
+    ],
+    "track_relief_mm": 1.058,
+    "ribbon_width_mm": [
+      4.0,
+      4.0
+    ],
+    "top_slope_deg_p50_p95_max": [
+      0.4,
+      1.1,
+      43.7
+    ],
+    "watertight": true,
+    "bodies": 1,
+    "euler": 0,
+    "volume_cm3": 7.5,
+    "triangles": 16400,
+    "exaggeration": 1.0,
+    "horizontal_edge_fraction_pct": 100.0,
+    "self_crossing": false,
+    "stl": "out/10_silverstone_track.stl",
+    "real_length_km": 5.887
+  },
+  {
+    "round": 11,
+    "circuit": "red_bull_ring",
+    "country": "Austria",
+    "grand_prix": "Austrian Grand Prix",
+    "mode": "track-skyline-vector-ribbon",
+    "orientation": "official-f1-map",
+    "official_rot_deg": 8.69,
+    "official_reflect": false,
+    "scale": "1:9034",
+    "footprint_mm": [
+      150.0,
+      86.63
+    ],
+    "height_mm": [
+      0.0,
+      9.79
+    ],
+    "track_relief_mm": 6.638,
+    "ribbon_width_mm": [
+      4.0,
+      4.0
+    ],
+    "top_slope_deg_p50_p95_max": [
+      1.8,
+      6.1,
+      39.2
+    ],
+    "watertight": true,
+    "bodies": 1,
+    "euler": 0,
+    "volume_cm3": 11.154,
+    "triangles": 16512,
+    "exaggeration": 1.0,
+    "horizontal_edge_fraction_pct": 100.0,
+    "self_crossing": false,
+    "stl": "out/11_red_bull_ring_track.stl",
+    "real_length_km": 4.309
+  },
+  {
+    "round": 12,
+    "circuit": "spa",
+    "country": "Belgium",
+    "grand_prix": "Belgian Grand Prix",
+    "mode": "track-skyline-vector-ribbon",
+    "orientation": "official-f1-map",
+    "official_rot_deg": 97.64,
+    "official_reflect": false,
+    "scale": "1:13966",
+    "footprint_mm": [
+      142.43,
+      95.0
+    ],
+    "height_mm": [
+      0.0,
+      10.135
+    ],
+    "track_relief_mm": 7.469,
+    "ribbon_width_mm": [
+      4.0,
+      4.0
+    ],
+    "top_slope_deg_p50_p95_max": [
+      2.6,
+      6.9,
+      29.7
+    ],
+    "watertight": true,
+    "bodies": 1,
+    "euler": 0,
+    "volume_cm3": 12.171,
+    "triangles": 16504,
+    "exaggeration": 1.0,
+    "horizontal_edge_fraction_pct": 100.0,
+    "self_crossing": false,
+    "stl": "out/12_spa_track.stl",
+    "real_length_km": 6.989
+  },
+  {
+    "round": 13,
+    "circuit": "hungaroring",
+    "country": "Hungary",
+    "grand_prix": "Hungarian Grand Prix",
+    "mode": "track-skyline-vector-ribbon",
+    "orientation": "official-f1-map",
+    "official_rot_deg": -50.94,
+    "official_reflect": false,
+    "scale": "1:10121",
+    "footprint_mm": [
+      99.9,
+      95.0
+    ],
+    "height_mm": [
+      0.0,
+      8.032
+    ],
+    "track_relief_mm": 3.764,
+    "ribbon_width_mm": [
+      4.0,
+      4.0
+    ],
+    "top_slope_deg_p50_p95_max": [
+      1.2,
+      4.6,
+      59.9
+    ],
+    "watertight": true,
+    "bodies": 1,
+    "euler": 0,
+    "volume_cm3": 11.2,
+    "triangles": 12432,
+    "exaggeration": 1.0,
+    "horizontal_edge_fraction_pct": 100.0,
+    "self_crossing": false,
+    "stl": "out/13_hungaroring_track.stl",
+    "real_length_km": 4.381
+  },
+  {
+    "round": 14,
+    "circuit": "monza",
+    "country": "Italy",
+    "grand_prix": "Italian Grand Prix",
+    "mode": "track-skyline-vector-ribbon",
+    "orientation": "official-f1-map",
+    "official_rot_deg": 95.09,
+    "official_reflect": false,
+    "scale": "1:15417",
+    "footprint_mm": [
+      150.0,
+      76.9
+    ],
+    "height_mm": [
+      0.0,
+      4.254
+    ],
+    "track_relief_mm": 1.112,
+    "ribbon_width_mm": [
+      4.0,
+      4.0
+    ],
+    "top_slope_deg_p50_p95_max": [
+      0.6,
+      2.0,
+      33.4
+    ],
+    "watertight": true,
+    "bodies": 1,
+    "euler": 0,
+    "volume_cm3": 5.682,
+    "triangles": 12800,
+    "exaggeration": 1.0,
+    "horizontal_edge_fraction_pct": 100.0,
+    "self_crossing": false,
+    "stl": "out/14_monza_track.stl",
+    "real_length_km": 5.788
+  },
+  {
+    "round": 15,
+    "circuit": "madrid",
+    "country": "Spain",
+    "grand_prix": "Spanish Grand Prix",
+    "mode": "track-skyline-vector-ribbon",
+    "orientation": "official-f1-map",
+    "official_rot_deg": -90.31,
+    "official_reflect": false,
+    "scale": "1:12417",
+    "footprint_mm": [
+      150.0,
+      93.94
+    ],
+    "height_mm": [
+      0.0,
+      5.621
+    ],
+    "track_relief_mm": 2.432,
+    "ribbon_width_mm": [
+      4.0,
+      4.0
+    ],
+    "top_slope_deg_p50_p95_max": [
+      1.1,
+      3.7,
+      36.1
+    ],
+    "watertight": true,
+    "bodies": 1,
+    "euler": 0,
+    "volume_cm3": 7.535,
+    "triangles": 14384,
+    "exaggeration": 1.0,
+    "horizontal_edge_fraction_pct": 100.0,
+    "self_crossing": false,
+    "stl": "out/15_madrid_track.stl",
+    "real_length_km": 5.43
+  },
+  {
+    "round": 16,
+    "circuit": "baku",
+    "country": "Azerbaijan",
+    "grand_prix": "Azerbaijan Grand Prix",
+    "mode": "track-skyline-vector-ribbon",
+    "orientation": "official-f1-map",
+    "official_rot_deg": -55.04,
+    "official_reflect": false,
+    "scale": "1:15051",
+    "footprint_mm": [
+      150.0,
+      90.53
+    ],
+    "height_mm": [
+      0.0,
+      5.166
+    ],
+    "track_relief_mm": 2.219,
+    "ribbon_width_mm": [
+      4.0,
+      4.0
+    ],
+    "top_slope_deg_p50_p95_max": [
+      1.0,
+      4.4,
+      54.7
+    ],
+    "watertight": true,
+    "bodies": 1,
+    "euler": 0,
+    "volume_cm3": 5.655,
+    "triangles": 12272,
+    "exaggeration": 1.0,
+    "horizontal_edge_fraction_pct": 100.0,
+    "self_crossing": false,
+    "stl": "out/16_baku_track.stl",
+    "real_length_km": 5.99
+  },
+  {
+    "round": 17,
+    "circuit": "istanbul",
+    "country": "Turkey",
+    "grand_prix": "Turkish Grand Prix",
+    "mode": "track-skyline-vector-ribbon",
+    "orientation": "official-f1-map",
+    "official_rot_deg": 3.18,
+    "official_reflect": false,
+    "scale": "1:15124",
+    "footprint_mm": [
+      94.89,
+      95.0
+    ],
+    "height_mm": [
+      0.0,
+      5.536
+    ],
+    "track_relief_mm": 2.758,
+    "ribbon_width_mm": [
+      4.0,
+      4.0
+    ],
+    "top_slope_deg_p50_p95_max": [
+      2.0,
+      4.7,
+      55.3
+    ],
+    "watertight": true,
+    "bodies": 1,
+    "euler": 0,
+    "volume_cm3": 5.667,
+    "triangles": 12312,
+    "exaggeration": 1.0,
+    "horizontal_edge_fraction_pct": 100.0,
+    "self_crossing": false,
+    "stl": "out/17_istanbul_track.stl",
+    "real_length_km": 5.314
+  },
+  {
+    "round": 18,
+    "circuit": "marina_bay",
+    "country": "Singapore",
+    "grand_prix": "Singapore Grand Prix",
+    "mode": "track-skyline-vector-ribbon",
+    "orientation": "official-f1-map",
+    "official_rot_deg": -0.3,
+    "official_reflect": false,
+    "scale": "1:10040",
+    "footprint_mm": [
+      146.22,
+      95.0
+    ],
+    "height_mm": [
+      0.0,
+      6.106
+    ],
+    "track_relief_mm": 3.258,
+    "ribbon_width_mm": [
+      4.0,
+      4.0
+    ],
+    "top_slope_deg_p50_p95_max": [
+      2.3,
+      9.3,
+      59.1
+    ],
+    "watertight": true,
+    "bodies": 1,
+    "euler": 0,
+    "volume_cm3": 8.436,
+    "triangles": 16312,
+    "exaggeration": 1.0,
+    "horizontal_edge_fraction_pct": 100.0,
+    "self_crossing": false,
+    "stl": "out/18_marina_bay_track.stl",
+    "real_length_km": 4.93
+  },
+  {
+    "round": 19,
+    "circuit": "cota",
+    "country": "United States",
+    "grand_prix": "United States Grand Prix",
+    "mode": "track-skyline-vector-ribbon",
+    "orientation": "official-f1-map",
+    "official_rot_deg": -7.64,
+    "official_reflect": false,
+    "scale": "1:12886",
+    "footprint_mm": [
+      150.0,
+      73.29
+    ],
+    "height_mm": [
+      0.0,
+      5.642
+    ],
+    "track_relief_mm": 2.746,
+    "ribbon_width_mm": [
+      4.0,
+      4.0
+    ],
+    "top_slope_deg_p50_p95_max": [
+      1.3,
+      5.4,
+      36.7
+    ],
+    "watertight": true,
+    "bodies": 1,
+    "euler": 0,
+    "volume_cm3": 6.877,
+    "triangles": 14536,
+    "exaggeration": 1.0,
+    "horizontal_edge_fraction_pct": 100.0,
+    "self_crossing": false,
+    "stl": "out/19_cota_track.stl",
+    "real_length_km": 5.519
+  },
+  {
+    "round": 20,
+    "circuit": "mexico_city",
+    "country": "Mexico",
+    "grand_prix": "Mexico City Grand Prix",
+    "mode": "track-skyline-vector-ribbon",
+    "orientation": "official-f1-map",
+    "official_rot_deg": 6.42,
+    "official_reflect": false,
+    "scale": "1:10146",
+    "footprint_mm": [
+      147.42,
+      95.0
+    ],
+    "height_mm": [
+      0.0,
+      4.511
+    ],
+    "track_relief_mm": 1.837,
+    "ribbon_width_mm": [
+      4.0,
+      4.0
+    ],
+    "top_slope_deg_p50_p95_max": [
+      1.3,
+      5.3,
+      57.9
+    ],
+    "watertight": true,
+    "bodies": 1,
+    "euler": 0,
+    "volume_cm3": 6.111,
+    "triangles": 12608,
+    "exaggeration": 1.0,
+    "horizontal_edge_fraction_pct": 100.0,
+    "self_crossing": false,
+    "stl": "out/20_mexico_city_track.stl",
+    "real_length_km": 4.297
+  },
+  {
+    "round": 21,
+    "circuit": "interlagos",
+    "country": "Brazil",
+    "grand_prix": "Sao Paulo Grand Prix",
+    "mode": "track-skyline-vector-ribbon",
+    "orientation": "official-f1-map",
+    "official_rot_deg": -90.38,
+    "official_reflect": false,
+    "scale": "1:7274",
+    "footprint_mm": [
+      147.53,
+      95.0
+    ],
+    "height_mm": [
+      0.0,
+      8.725
+    ],
+    "track_relief_mm": 5.735,
+    "ribbon_width_mm": [
+      4.0,
+      4.0
+    ],
+    "top_slope_deg_p50_p95_max": [
+      2.1,
+      5.4,
+      49.5
+    ],
+    "watertight": true,
+    "bodies": 1,
+    "euler": 0,
+    "volume_cm3": 14.129,
+    "triangles": 19696,
+    "exaggeration": 1.0,
+    "horizontal_edge_fraction_pct": 100.0,
+    "self_crossing": false,
+    "stl": "out/21_interlagos_track.stl",
+    "real_length_km": 4.29
+  },
+  {
+    "round": 22,
+    "circuit": "las_vegas",
+    "country": "United States",
+    "grand_prix": "Las Vegas Grand Prix",
+    "mode": "track-skyline-vector-ribbon",
+    "orientation": "official-f1-map",
+    "official_rot_deg": 88.41,
+    "official_reflect": false,
+    "scale": "1:13354",
+    "footprint_mm": [
+      150.0,
+      93.24
+    ],
+    "height_mm": [
+      0.0,
+      3.921
+    ],
+    "track_relief_mm": 1.17,
+    "ribbon_width_mm": [
+      4.0,
+      4.0
+    ],
+    "top_slope_deg_p50_p95_max": [
+      0.3,
+      1.0,
+      48.0
+    ],
+    "watertight": true,
+    "bodies": 1,
+    "euler": 0,
+    "volume_cm3": 6.096,
+    "triangles": 15296,
+    "exaggeration": 1.0,
+    "horizontal_edge_fraction_pct": 100.0,
+    "self_crossing": false,
+    "stl": "out/22_las_vegas_track.stl",
+    "real_length_km": 6.218
+  },
+  {
+    "round": 23,
+    "circuit": "lusail",
+    "country": "Qatar",
+    "grand_prix": "Qatar Grand Prix",
+    "mode": "track-skyline-vector-ribbon",
+    "orientation": "official-f1-map",
+    "official_rot_deg": 60.81,
+    "official_reflect": false,
+    "scale": "1:10472",
+    "footprint_mm": [
+      126.63,
+      95.0
+    ],
+    "height_mm": [
+      0.0,
+      3.545
+    ],
+    "track_relief_mm": 0.704,
+    "ribbon_width_mm": [
+      4.0,
+      4.0
+    ],
+    "top_slope_deg_p50_p95_max": [
+      0.5,
+      2.1,
+      13.7
+    ],
+    "watertight": true,
+    "bodies": 1,
+    "euler": 0,
+    "volume_cm3": 6.477,
+    "triangles": 13152,
+    "exaggeration": 1.0,
+    "horizontal_edge_fraction_pct": 100.0,
+    "self_crossing": false,
+    "stl": "out/23_lusail_track.stl",
+    "real_length_km": 5.413
+  },
+  {
+    "round": 24,
+    "circuit": "yas_marina",
+    "country": "United Arab Emirates",
+    "grand_prix": "Abu Dhabi Grand Prix",
+    "mode": "track-skyline-vector-ribbon",
+    "orientation": "official-f1-map",
+    "official_rot_deg": -97.59,
+    "official_reflect": false,
+    "scale": "1:11983",
+    "footprint_mm": [
+      150.0,
+      64.31
+    ],
+    "height_mm": [
+      0.0,
+      3.523
+    ],
+    "track_relief_mm": 0.583,
+    "ribbon_width_mm": [
+      4.0,
+      4.0
+    ],
+    "top_slope_deg_p50_p95_max": [
+      0.7,
+      2.5,
+      19.1
+    ],
+    "watertight": true,
+    "bodies": 1,
+    "euler": 0,
+    "volume_cm3": 5.696,
+    "triangles": 14744,
+    "exaggeration": 1.0,
+    "horizontal_edge_fraction_pct": 100.0,
+    "self_crossing": false,
+    "stl": "out/24_yas_marina_track.stl",
+    "real_length_km": 5.287
+  }
+]

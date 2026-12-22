@@ -1,0 +1,39 @@
+{
+  "round": 13,
+  "circuit": "hungaroring",
+  "country": "Hungary",
+  "grand_prix": "Hungarian Grand Prix",
+  "mode": "track-skyline-vector-ribbon",
+  "orientation": "official-f1-map",
+  "official_rot_deg": -50.94,
+  "official_reflect": false,
+  "scale": "1:10121",
+  "footprint_mm": [
+    99.9,
+    95.0
+  ],
+  "height_mm": [
+    0.0,
+    8.032
+  ],
+  "track_relief_mm": 3.764,
+  "ribbon_width_mm": [
+    4.0,
+    4.0
+  ],
+  "top_slope_deg_p50_p95_max": [
+    1.2,
+    4.6,
+    59.9
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "euler": 0,
+  "volume_cm3": 11.2,
+  "triangles": 12432,
+  "exaggeration": 1.0,
+  "horizontal_edge_fraction_pct": 100.0,
+  "self_crossing": false,
+  "stl": "out/13_hungaroring_track.stl",
+  "real_length_km": 4.381
+}

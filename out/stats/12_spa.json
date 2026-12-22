@@ -1,0 +1,39 @@
+{
+  "round": 12,
+  "circuit": "spa",
+  "country": "Belgium",
+  "grand_prix": "Belgian Grand Prix",
+  "mode": "track-skyline-vector-ribbon",
+  "orientation": "official-f1-map",
+  "official_rot_deg": 97.64,
+  "official_reflect": false,
+  "scale": "1:13966",
+  "footprint_mm": [
+    142.43,
+    95.0
+  ],
+  "height_mm": [
+    0.0,
+    10.135
+  ],
+  "track_relief_mm": 7.469,
+  "ribbon_width_mm": [
+    4.0,
+    4.0
+  ],
+  "top_slope_deg_p50_p95_max": [
+    2.6,
+    6.9,
+    29.7
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "euler": 0,
+  "volume_cm3": 12.171,
+  "triangles": 16504,
+  "exaggeration": 1.0,
+  "horizontal_edge_fraction_pct": 100.0,
+  "self_crossing": false,
+  "stl": "out/12_spa_track.stl",
+  "real_length_km": 6.989
+}

@@ -1,0 +1,39 @@
+{
+  "round": 20,
+  "circuit": "mexico_city",
+  "country": "Mexico",
+  "grand_prix": "Mexico City Grand Prix",
+  "mode": "track-skyline-vector-ribbon",
+  "orientation": "official-f1-map",
+  "official_rot_deg": 6.42,
+  "official_reflect": false,
+  "scale": "1:10146",
+  "footprint_mm": [
+    147.42,
+    95.0
+  ],
+  "height_mm": [
+    0.0,
+    4.511
+  ],
+  "track_relief_mm": 1.837,
+  "ribbon_width_mm": [
+    4.0,
+    4.0
+  ],
+  "top_slope_deg_p50_p95_max": [
+    1.3,
+    5.3,
+    57.9
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "euler": 0,
+  "volume_cm3": 6.111,
+  "triangles": 12608,
+  "exaggeration": 1.0,
+  "horizontal_edge_fraction_pct": 100.0,
+  "self_crossing": false,
+  "stl": "out/20_mexico_city_track.stl",
+  "real_length_km": 4.297
+}

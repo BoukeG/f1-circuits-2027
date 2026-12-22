@@ -1,0 +1,39 @@
+{
+  "round": 19,
+  "circuit": "cota",
+  "country": "United States",
+  "grand_prix": "United States Grand Prix",
+  "mode": "track-skyline-vector-ribbon",
+  "orientation": "official-f1-map",
+  "official_rot_deg": -7.64,
+  "official_reflect": false,
+  "scale": "1:12886",
+  "footprint_mm": [
+    150.0,
+    73.29
+  ],
+  "height_mm": [
+    0.0,
+    5.642
+  ],
+  "track_relief_mm": 2.746,
+  "ribbon_width_mm": [
+    4.0,
+    4.0
+  ],
+  "top_slope_deg_p50_p95_max": [
+    1.3,
+    5.4,
+    36.7
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "euler": 0,
+  "volume_cm3": 6.877,
+  "triangles": 14536,
+  "exaggeration": 1.0,
+  "horizontal_edge_fraction_pct": 100.0,
+  "self_crossing": false,
+  "stl": "out/19_cota_track.stl",
+  "real_length_km": 5.519
+}

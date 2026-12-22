@@ -1,0 +1,39 @@
+{
+  "round": 11,
+  "circuit": "red_bull_ring",
+  "country": "Austria",
+  "grand_prix": "Austrian Grand Prix",
+  "mode": "track-skyline-vector-ribbon",
+  "orientation": "official-f1-map",
+  "official_rot_deg": 8.69,
+  "official_reflect": false,
+  "scale": "1:9034",
+  "footprint_mm": [
+    150.0,
+    86.63
+  ],
+  "height_mm": [
+    0.0,
+    9.79
+  ],
+  "track_relief_mm": 6.638,
+  "ribbon_width_mm": [
+    4.0,
+    4.0
+  ],
+  "top_slope_deg_p50_p95_max": [
+    1.8,
+    6.1,
+    39.2
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "euler": 0,
+  "volume_cm3": 11.154,
+  "triangles": 16512,
+  "exaggeration": 1.0,
+  "horizontal_edge_fraction_pct": 100.0,
+  "self_crossing": false,
+  "stl": "out/11_red_bull_ring_track.stl",
+  "real_length_km": 4.309
+}

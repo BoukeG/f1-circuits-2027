@@ -1,0 +1,39 @@
+{
+  "round": 10,
+  "circuit": "silverstone",
+  "country": "United Kingdom",
+  "grand_prix": "British Grand Prix",
+  "mode": "track-skyline-vector-ribbon",
+  "orientation": "official-f1-map",
+  "official_rot_deg": -91.5,
+  "official_reflect": false,
+  "scale": "1:11738",
+  "footprint_mm": [
+    150.0,
+    91.61
+  ],
+  "height_mm": [
+    0.0,
+    4.166
+  ],
+  "track_relief_mm": 1.058,
+  "ribbon_width_mm": [
+    4.0,
+    4.0
+  ],
+  "top_slope_deg_p50_p95_max": [
+    0.4,
+    1.1,
+    43.7
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "euler": 0,
+  "volume_cm3": 7.5,
+  "triangles": 16400,
+  "exaggeration": 1.0,
+  "horizontal_edge_fraction_pct": 100.0,
+  "self_crossing": false,
+  "stl": "out/10_silverstone_track.stl",
+  "real_length_km": 5.887
+}

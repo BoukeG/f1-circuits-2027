@@ -1,0 +1,39 @@
+{
+  "round": 23,
+  "circuit": "lusail",
+  "country": "Qatar",
+  "grand_prix": "Qatar Grand Prix",
+  "mode": "track-skyline-vector-ribbon",
+  "orientation": "official-f1-map",
+  "official_rot_deg": 60.81,
+  "official_reflect": false,
+  "scale": "1:10472",
+  "footprint_mm": [
+    126.63,
+    95.0
+  ],
+  "height_mm": [
+    0.0,
+    3.545
+  ],
+  "track_relief_mm": 0.704,
+  "ribbon_width_mm": [
+    4.0,
+    4.0
+  ],
+  "top_slope_deg_p50_p95_max": [
+    0.5,
+    2.1,
+    13.7
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "euler": 0,
+  "volume_cm3": 6.477,
+  "triangles": 13152,
+  "exaggeration": 1.0,
+  "horizontal_edge_fraction_pct": 100.0,
+  "self_crossing": false,
+  "stl": "out/23_lusail_track.stl",
+  "real_length_km": 5.413
+}

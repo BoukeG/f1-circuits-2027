@@ -1,0 +1,39 @@
+{
+  "round": 5,
+  "circuit": "shanghai",
+  "country": "China",
+  "grand_prix": "Chinese Grand Prix",
+  "mode": "track-skyline-vector-ribbon",
+  "orientation": "official-f1-map",
+  "official_rot_deg": -123.14,
+  "official_reflect": false,
+  "scale": "1:9416",
+  "footprint_mm": [
+    144.93,
+    95.0
+  ],
+  "height_mm": [
+    0.0,
+    3.33
+  ],
+  "track_relief_mm": 0.484,
+  "ribbon_width_mm": [
+    4.0,
+    4.0
+  ],
+  "top_slope_deg_p50_p95_max": [
+    0.5,
+    1.6,
+    54.5
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "euler": 0,
+  "volume_cm3": 7.157,
+  "triangles": 15312,
+  "exaggeration": 1.0,
+  "horizontal_edge_fraction_pct": 100.0,
+  "self_crossing": false,
+  "stl": "out/05_shanghai_track.stl",
+  "real_length_km": 5.445
+}

@@ -1,0 +1,39 @@
+{
+  "round": 22,
+  "circuit": "las_vegas",
+  "country": "United States",
+  "grand_prix": "Las Vegas Grand Prix",
+  "mode": "track-skyline-vector-ribbon",
+  "orientation": "official-f1-map",
+  "official_rot_deg": 88.41,
+  "official_reflect": false,
+  "scale": "1:13354",
+  "footprint_mm": [
+    150.0,
+    93.24
+  ],
+  "height_mm": [
+    0.0,
+    3.921
+  ],
+  "track_relief_mm": 1.17,
+  "ribbon_width_mm": [
+    4.0,
+    4.0
+  ],
+  "top_slope_deg_p50_p95_max": [
+    0.3,
+    1.0,
+    48.0
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "euler": 0,
+  "volume_cm3": 6.096,
+  "triangles": 15296,
+  "exaggeration": 1.0,
+  "horizontal_edge_fraction_pct": 100.0,
+  "self_crossing": false,
+  "stl": "out/22_las_vegas_track.stl",
+  "real_length_km": 6.218
+}

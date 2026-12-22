@@ -1,0 +1,39 @@
+{
+  "round": 8,
+  "circuit": "monaco",
+  "country": "Monaco",
+  "grand_prix": "Monaco Grand Prix",
+  "mode": "track-skyline-vector-ribbon",
+  "orientation": "official-f1-map",
+  "official_rot_deg": -43.5,
+  "official_reflect": false,
+  "scale": "1:7688",
+  "footprint_mm": [
+    150.0,
+    64.26
+  ],
+  "height_mm": [
+    0.0,
+    9.458
+  ],
+  "track_relief_mm": 6.723,
+  "ribbon_width_mm": [
+    4.0,
+    4.0
+  ],
+  "top_slope_deg_p50_p95_max": [
+    3.0,
+    10.6,
+    57.0
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "euler": 0,
+  "volume_cm3": 9.251,
+  "triangles": 13544,
+  "exaggeration": 1.0,
+  "horizontal_edge_fraction_pct": 100.0,
+  "self_crossing": false,
+  "stl": "out/08_monaco_track.stl",
+  "real_length_km": 3.326
+}

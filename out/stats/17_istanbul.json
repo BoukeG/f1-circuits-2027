@@ -1,0 +1,39 @@
+{
+  "round": 17,
+  "circuit": "istanbul",
+  "country": "Turkey",
+  "grand_prix": "Turkish Grand Prix",
+  "mode": "track-skyline-vector-ribbon",
+  "orientation": "official-f1-map",
+  "official_rot_deg": 3.18,
+  "official_reflect": false,
+  "scale": "1:15124",
+  "footprint_mm": [
+    94.89,
+    95.0
+  ],
+  "height_mm": [
+    0.0,
+    5.536
+  ],
+  "track_relief_mm": 2.758,
+  "ribbon_width_mm": [
+    4.0,
+    4.0
+  ],
+  "top_slope_deg_p50_p95_max": [
+    2.0,
+    4.7,
+    55.3
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "euler": 0,
+  "volume_cm3": 5.667,
+  "triangles": 12312,
+  "exaggeration": 1.0,
+  "horizontal_edge_fraction_pct": 100.0,
+  "self_crossing": false,
+  "stl": "out/17_istanbul_track.stl",
+  "real_length_km": 5.314
+}

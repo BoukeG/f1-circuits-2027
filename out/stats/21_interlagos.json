@@ -1,0 +1,39 @@
+{
+  "round": 21,
+  "circuit": "interlagos",
+  "country": "Brazil",
+  "grand_prix": "Sao Paulo Grand Prix",
+  "mode": "track-skyline-vector-ribbon",
+  "orientation": "official-f1-map",
+  "official_rot_deg": -90.38,
+  "official_reflect": false,
+  "scale": "1:7274",
+  "footprint_mm": [
+    147.53,
+    95.0
+  ],
+  "height_mm": [
+    0.0,
+    8.725
+  ],
+  "track_relief_mm": 5.735,
+  "ribbon_width_mm": [
+    4.0,
+    4.0
+  ],
+  "top_slope_deg_p50_p95_max": [
+    2.1,
+    5.4,
+    49.5
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "euler": 0,
+  "volume_cm3": 14.129,
+  "triangles": 19696,
+  "exaggeration": 1.0,
+  "horizontal_edge_fraction_pct": 100.0,
+  "self_crossing": false,
+  "stl": "out/21_interlagos_track.stl",
+  "real_length_km": 4.29
+}

@@ -1,0 +1,39 @@
+{
+  "round": 14,
+  "circuit": "monza",
+  "country": "Italy",
+  "grand_prix": "Italian Grand Prix",
+  "mode": "track-skyline-vector-ribbon",
+  "orientation": "official-f1-map",
+  "official_rot_deg": 95.09,
+  "official_reflect": false,
+  "scale": "1:15417",
+  "footprint_mm": [
+    150.0,
+    76.9
+  ],
+  "height_mm": [
+    0.0,
+    4.254
+  ],
+  "track_relief_mm": 1.112,
+  "ribbon_width_mm": [
+    4.0,
+    4.0
+  ],
+  "top_slope_deg_p50_p95_max": [
+    0.6,
+    2.0,
+    33.4
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "euler": 0,
+  "volume_cm3": 5.682,
+  "triangles": 12800,
+  "exaggeration": 1.0,
+  "horizontal_edge_fraction_pct": 100.0,
+  "self_crossing": false,
+  "stl": "out/14_monza_track.stl",
+  "real_length_km": 5.788
+}

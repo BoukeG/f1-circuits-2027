@@ -1,0 +1,39 @@
+{
+  "round": 6,
+  "circuit": "miami",
+  "country": "United States",
+  "grand_prix": "Miami Grand Prix",
+  "mode": "track-skyline-vector-ribbon",
+  "orientation": "official-f1-map",
+  "official_rot_deg": 17.77,
+  "official_reflect": false,
+  "scale": "1:9576",
+  "footprint_mm": [
+    144.35,
+    95.0
+  ],
+  "height_mm": [
+    0.0,
+    2.837
+  ],
+  "track_relief_mm": 0.232,
+  "ribbon_width_mm": [
+    4.0,
+    4.0
+  ],
+  "top_slope_deg_p50_p95_max": [
+    0.1,
+    0.7,
+    9.1
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "euler": 0,
+  "volume_cm3": 6.035,
+  "triangles": 17368,
+  "exaggeration": 1.0,
+  "horizontal_edge_fraction_pct": 100.0,
+  "self_crossing": false,
+  "stl": "out/06_miami_track.stl",
+  "real_length_km": 5.417
+}

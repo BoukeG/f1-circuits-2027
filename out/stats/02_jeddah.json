@@ -1,0 +1,39 @@
+{
+  "round": 2,
+  "circuit": "jeddah",
+  "country": "Saudi Arabia",
+  "grand_prix": "Saudi Arabian Grand Prix",
+  "mode": "track-skyline-vector-ribbon",
+  "orientation": "official-f1-map",
+  "official_rot_deg": 110.79,
+  "official_reflect": false,
+  "scale": "1:16590",
+  "footprint_mm": [
+    150.0,
+    88.37
+  ],
+  "height_mm": [
+    0.0,
+    3.328
+  ],
+  "track_relief_mm": 0.595,
+  "ribbon_width_mm": [
+    4.0,
+    4.0
+  ],
+  "top_slope_deg_p50_p95_max": [
+    0.6,
+    2.3,
+    38.4
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "euler": 0,
+  "volume_cm3": 4.584,
+  "triangles": 10840,
+  "exaggeration": 1.0,
+  "horizontal_edge_fraction_pct": 100.0,
+  "self_crossing": false,
+  "stl": "out/02_jeddah_track.stl",
+  "real_length_km": 6.174
+}

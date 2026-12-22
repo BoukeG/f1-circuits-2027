@@ -1,0 +1,39 @@
+{
+  "round": 7,
+  "circuit": "montreal",
+  "country": "Canada",
+  "grand_prix": "Canadian Grand Prix",
+  "mode": "track-skyline-vector-ribbon",
+  "orientation": "official-f1-map",
+  "official_rot_deg": 54.12,
+  "official_reflect": false,
+  "scale": "1:12372",
+  "footprint_mm": [
+    150.0,
+    77.72
+  ],
+  "height_mm": [
+    0.0,
+    3.096
+  ],
+  "track_relief_mm": 0.327,
+  "ribbon_width_mm": [
+    4.0,
+    4.0
+  ],
+  "top_slope_deg_p50_p95_max": [
+    0.1,
+    1.3,
+    22.6
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "euler": 0,
+  "volume_cm3": 4.022,
+  "triangles": 10984,
+  "exaggeration": 1.0,
+  "horizontal_edge_fraction_pct": 100.0,
+  "self_crossing": false,
+  "stl": "out/07_montreal_track.stl",
+  "real_length_km": 4.365
+}

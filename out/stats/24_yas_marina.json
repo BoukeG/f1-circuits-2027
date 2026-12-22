@@ -1,0 +1,39 @@
+{
+  "round": 24,
+  "circuit": "yas_marina",
+  "country": "United Arab Emirates",
+  "grand_prix": "Abu Dhabi Grand Prix",
+  "mode": "track-skyline-vector-ribbon",
+  "orientation": "official-f1-map",
+  "official_rot_deg": -97.59,
+  "official_reflect": false,
+  "scale": "1:11983",
+  "footprint_mm": [
+    150.0,
+    64.31
+  ],
+  "height_mm": [
+    0.0,
+    3.523
+  ],
+  "track_relief_mm": 0.583,
+  "ribbon_width_mm": [
+    4.0,
+    4.0
+  ],
+  "top_slope_deg_p50_p95_max": [
+    0.7,
+    2.5,
+    19.1
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "euler": 0,
+  "volume_cm3": 5.696,
+  "triangles": 14744,
+  "exaggeration": 1.0,
+  "horizontal_edge_fraction_pct": 100.0,
+  "self_crossing": false,
+  "stl": "out/24_yas_marina_track.stl",
+  "real_length_km": 5.287
+}

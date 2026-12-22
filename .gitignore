@@ -1,0 +1,22 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local slicer / tools (not part of the repo)
+tools/
+
+# Scratch experiments (the canonical pipeline lives in scripts/)
+scratch/
+
+# Editor
+.idea/
+.vscode/
+*.swp

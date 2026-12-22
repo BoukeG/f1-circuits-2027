@@ -1,0 +1,39 @@
+{
+  "round": 18,
+  "circuit": "marina_bay",
+  "country": "Singapore",
+  "grand_prix": "Singapore Grand Prix",
+  "mode": "track-skyline-vector-ribbon",
+  "orientation": "official-f1-map",
+  "official_rot_deg": -0.3,
+  "official_reflect": false,
+  "scale": "1:10040",
+  "footprint_mm": [
+    146.22,
+    95.0
+  ],
+  "height_mm": [
+    0.0,
+    6.106
+  ],
+  "track_relief_mm": 3.258,
+  "ribbon_width_mm": [
+    4.0,
+    4.0
+  ],
+  "top_slope_deg_p50_p95_max": [
+    2.3,
+    9.3,
+    59.1
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "euler": 0,
+  "volume_cm3": 8.436,
+  "triangles": 16312,
+  "exaggeration": 1.0,
+  "horizontal_edge_fraction_pct": 100.0,
+  "self_crossing": false,
+  "stl": "out/18_marina_bay_track.stl",
+  "real_length_km": 4.93
+}

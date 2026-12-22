@@ -1,0 +1,1263 @@
+{
+  "season": 2027,
+  "rounds": 24,
+  "source": "2027 Formula One World Championship calendar (24 rounds). Race dates from the published calendar; session dates auto-derived (see notes).",
+  "generated": "2026-12-22",
+  "envelope_mm": [
+    150,
+    95
+  ],
+  "ribbon_width_mm": 4.0,
+  "z_scale": "1x true-scale, isotropic (same ratio as XY); a 2.6 mm plinth sits under the relief",
+  "notes": "All tracks in official F1 map orientation, uniform 4 mm ribbon, true-scale 1x relief. Suzuka keeps a +1.2 mm figure-8 crossing lift. Session dates assume a Sunday race (Fri FP1/FP2, Sat FP3/Qualifying, Sun Race); sprint weekends use Fri FP1/Sprint Qualifying, Sat Sprint/Qualifying. PROVISIONAL: verify against official FIA announcements - special cases (e.g. a Saturday Las Vegas race) may need manual adjustment.",
+  "events": [
+    {
+      "round": 1,
+      "country": "Bahrain",
+      "country_code": "bh",
+      "grand_prix": "Bahrain Grand Prix",
+      "circuit": "Bahrain International Circuit",
+      "location": "Sakhir",
+      "flag_svg": "flags/bh.svg",
+      "stl": "01_bahrain_track.stl",
+      "scale": "1:8549",
+      "footprint_mm": [
+        143.73,
+        95.0
+      ],
+      "height_mm": [
+        0.0,
+        5.243
+      ],
+      "track_relief_mm": 2.516,
+      "orientation": "official-f1-map",
+      "official_rot_deg": 93.25,
+      "official_reflect": false,
+      "z_scale": "1x true-scale (isotropic, identical to XY)",
+      "race_date": "2027-03-14",
+      "weekend": {
+        "start": "2027-03-12",
+        "end": "2027-03-14"
+      },
+      "sprint": true,
+      "sessions": [
+        {
+          "name": "Practice 1",
+          "date": "2027-03-12"
+        },
+        {
+          "name": "Sprint Qualifying",
+          "date": "2027-03-12"
+        },
+        {
+          "name": "Sprint",
+          "date": "2027-03-13"
+        },
+        {
+          "name": "Qualifying",
+          "date": "2027-03-13"
+        },
+        {
+          "name": "Race",
+          "date": "2027-03-14"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "country": "Saudi Arabia",
+      "country_code": "sa",
+      "grand_prix": "Saudi Arabian Grand Prix",
+      "circuit": "Jeddah Corniche Circuit",
+      "location": "Jeddah",
+      "flag_svg": "flags/sa.svg",
+      "stl": "02_jeddah_track.stl",
+      "scale": "1:16590",
+      "footprint_mm": [
+        150.0,
+        88.37
+      ],
+      "height_mm": [
+        0.0,
+        3.328
+      ],
+      "track_relief_mm": 0.595,
+      "orientation": "official-f1-map",
+      "official_rot_deg": 110.79,
+      "official_reflect": false,
+      "z_scale": "1x true-scale (isotropic, identical to XY)",
+      "race_date": "2027-03-21",
+      "weekend": {
+        "start": "2027-03-19",
+        "end": "2027-03-21"
+      },
+      "sprint": false,
+      "sessions": [
+        {
+          "name": "Practice 1",
+          "date": "2027-03-19"
+        },
+        {
+          "name": "Practice 2",
+          "date": "2027-03-19"
+        },
+        {
+          "name": "Practice 3",
+          "date": "2027-03-20"
+        },
+        {
+          "name": "Qualifying",
+          "date": "2027-03-20"
+        },
+        {
+          "name": "Race",
+          "date": "2027-03-21"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "country": "Australia",
+      "country_code": "au",
+      "grand_prix": "Australian Grand Prix",
+      "circuit": "Albert Park Circuit",
+      "location": "Melbourne",
+      "flag_svg": "flags/au.svg",
+      "stl": "03_albert_park_track.stl",
+      "scale": "1:13498",
+      "footprint_mm": [
+        150.0,
+        75.97
+      ],
+      "height_mm": [
+        0.0,
+        3.413
+      ],
+      "track_relief_mm": 0.619,
+      "orientation": "official-f1-map",
+      "official_rot_deg": 44.84,
+      "official_reflect": false,
+      "z_scale": "1x true-scale (isotropic, identical to XY)",
+      "race_date": "2027-04-04",
+      "weekend": {
+        "start": "2027-04-02",
+        "end": "2027-04-04"
+      },
+      "sprint": true,
+      "sessions": [
+        {
+          "name": "Practice 1",
+          "date": "2027-04-02"
+        },
+        {
+          "name": "Sprint Qualifying",
+          "date": "2027-04-02"
+        },
+        {
+          "name": "Sprint",
+          "date": "2027-04-03"
+        },
+        {
+          "name": "Qualifying",
+          "date": "2027-04-03"
+        },
+        {
+          "name": "Race",
+          "date": "2027-04-04"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "country": "Japan",
+      "country_code": "jp",
+      "grand_prix": "Japanese Grand Prix",
+      "circuit": "Suzuka Circuit",
+      "location": "Suzuka",
+      "flag_svg": "flags/jp.svg",
+      "stl": "04_suzuka_track.stl",
+      "scale": "1:13542",
+      "footprint_mm": [
+        150.0,
+        79.08
+      ],
+      "height_mm": [
+        0.0,
+        6.083
+      ],
+      "track_relief_mm": 3.178,
+      "orientation": "official-f1-map",
+      "official_rot_deg": 0.0,
+      "official_reflect": true,
+      "z_scale": "1x true-scale (isotropic, identical to XY)",
+      "race_date": "2027-04-11",
+      "weekend": {
+        "start": "2027-04-09",
+        "end": "2027-04-11"
+      },
+      "sprint": true,
+      "sessions": [
+        {
+          "name": "Practice 1",
+          "date": "2027-04-09"
+        },
+        {
+          "name": "Sprint Qualifying",
+          "date": "2027-04-09"
+        },
+        {
+          "name": "Sprint",
+          "date": "2027-04-10"
+        },
+        {
+          "name": "Qualifying",
+          "date": "2027-04-10"
+        },
+        {
+          "name": "Race",
+          "date": "2027-04-11"
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "country": "China",
+      "country_code": "cn",
+      "grand_prix": "Chinese Grand Prix",
+      "circuit": "Shanghai International Circuit",
+      "location": "Shanghai",
+      "flag_svg": "flags/cn.svg",
+      "stl": "05_shanghai_track.stl",
+      "scale": "1:9416",
+      "footprint_mm": [
+        144.93,
+        95.0
+      ],
+      "height_mm": [
+        0.0,
+        3.33
+      ],
+      "track_relief_mm": 0.484,
+      "orientation": "official-f1-map",
+      "official_rot_deg": -123.14,
+      "official_reflect": false,
+      "z_scale": "1x true-scale (isotropic, identical to XY)",
+      "race_date": "2027-04-18",
+      "weekend": {
+        "start": "2027-04-16",
+        "end": "2027-04-18"
+      },
+      "sprint": false,
+      "sessions": [
+        {
+          "name": "Practice 1",
+          "date": "2027-04-16"
+        },
+        {
+          "name": "Practice 2",
+          "date": "2027-04-16"
+        },
+        {
+          "name": "Practice 3",
+          "date": "2027-04-17"
+        },
+        {
+          "name": "Qualifying",
+          "date": "2027-04-17"
+        },
+        {
+          "name": "Race",
+          "date": "2027-04-18"
+        }
+      ]
+    },
+    {
+      "round": 6,
+      "country": "United States",
+      "country_code": "us",
+      "grand_prix": "Miami Grand Prix",
+      "circuit": "Miami International Autodrome",
+      "location": "Miami Gardens, FL",
+      "flag_svg": "flags/us.svg",
+      "stl": "06_miami_track.stl",
+      "scale": "1:9576",
+      "footprint_mm": [
+        144.35,
+        95.0
+      ],
+      "height_mm": [
+        0.0,
+        2.837
+      ],
+      "track_relief_mm": 0.232,
+      "orientation": "official-f1-map",
+      "official_rot_deg": 17.77,
+      "official_reflect": false,
+      "z_scale": "1x true-scale (isotropic, identical to XY)",
+      "race_date": "2027-05-02",
+      "weekend": {
+        "start": "2027-04-30",
+        "end": "2027-05-02"
+      },
+      "sprint": false,
+      "sessions": [
+        {
+          "name": "Practice 1",
+          "date": "2027-04-30"
+        },
+        {
+          "name": "Practice 2",
+          "date": "2027-04-30"
+        },
+        {
+          "name": "Practice 3",
+          "date": "2027-05-01"
+        },
+        {
+          "name": "Qualifying",
+          "date": "2027-05-01"
+        },
+        {
+          "name": "Race",
+          "date": "2027-05-02"
+        }
+      ]
+    },
+    {
+      "round": 7,
+      "country": "Canada",
+      "country_code": "ca",
+      "grand_prix": "Canadian Grand Prix",
+      "circuit": "Circuit Gilles Villeneuve",
+      "location": "Montreal",
+      "flag_svg": "flags/ca.svg",
+      "stl": "07_montreal_track.stl",
+      "scale": "1:12372",
+      "footprint_mm": [
+        150.0,
+        77.72
+      ],
+      "height_mm": [
+        0.0,
+        3.096
+      ],
+      "track_relief_mm": 0.327,
+      "orientation": "official-f1-map",
+      "official_rot_deg": 54.12,
+      "official_reflect": false,
+      "z_scale": "1x true-scale (isotropic, identical to XY)",
+      "race_date": "2027-05-23",
+      "weekend": {
+        "start": "2027-05-21",
+        "end": "2027-05-23"
+      },
+      "sprint": true,
+      "sessions": [
+        {
+          "name": "Practice 1",
+          "date": "2027-05-21"
+        },
+        {
+          "name": "Sprint Qualifying",
+          "date": "2027-05-21"
+        },
+        {
+          "name": "Sprint",
+          "date": "2027-05-22"
+        },
+        {
+          "name": "Qualifying",
+          "date": "2027-05-22"
+        },
+        {
+          "name": "Race",
+          "date": "2027-05-23"
+        }
+      ]
+    },
+    {
+      "round": 8,
+      "country": "Monaco",
+      "country_code": "mc",
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monaco",
+      "flag_svg": "flags/mc.svg",
+      "stl": "08_monaco_track.stl",
+      "scale": "1:7688",
+      "footprint_mm": [
+        150.0,
+        64.26
+      ],
+      "height_mm": [
+        0.0,
+        9.458
+      ],
+      "track_relief_mm": 6.723,
+      "orientation": "official-f1-map",
+      "official_rot_deg": -43.5,
+      "official_reflect": false,
+      "z_scale": "1x true-scale (isotropic, identical to XY)",
+      "race_date": "2027-06-06",
+      "weekend": {
+        "start": "2027-06-04",
+        "end": "2027-06-06"
+      },
+      "sprint": true,
+      "sessions": [
+        {
+          "name": "Practice 1",
+          "date": "2027-06-04"
+        },
+        {
+          "name": "Sprint Qualifying",
+          "date": "2027-06-04"
+        },
+        {
+          "name": "Sprint",
+          "date": "2027-06-05"
+        },
+        {
+          "name": "Qualifying",
+          "date": "2027-06-05"
+        },
+        {
+          "name": "Race",
+          "date": "2027-06-06"
+        }
+      ]
+    },
+    {
+      "round": 9,
+      "country": "Portugal",
+      "country_code": "pt",
+      "grand_prix": "Portuguese Grand Prix",
+      "circuit": "Algarve International Circuit",
+      "location": "Portimao",
+      "flag_svg": "flags/pt.svg",
+      "stl": "09_portimao_track.stl",
+      "scale": "1:7880",
+      "footprint_mm": [
+        150.0,
+        90.36
+      ],
+      "height_mm": [
+        0.0,
+        7.811
+      ],
+      "track_relief_mm": 3.943,
+      "orientation": "official-f1-map",
+      "official_rot_deg": 89.98,
+      "official_reflect": false,
+      "z_scale": "1x true-scale (isotropic, identical to XY)",
+      "race_date": "2027-06-20",
+      "weekend": {
+        "start": "2027-06-18",
+        "end": "2027-06-20"
+      },
+      "sprint": false,
+      "sessions": [
+        {
+          "name": "Practice 1",
+          "date": "2027-06-18"
+        },
+        {
+          "name": "Practice 2",
+          "date": "2027-06-18"
+        },
+        {
+          "name": "Practice 3",
+          "date": "2027-06-19"
+        },
+        {
+          "name": "Qualifying",
+          "date": "2027-06-19"
+        },
+        {
+          "name": "Race",
+          "date": "2027-06-20"
+        }
+      ]
+    },
+    {
+      "round": 10,
+      "country": "United Kingdom",
+      "country_code": "gb",
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "flag_svg": "flags/gb.svg",
+      "stl": "10_silverstone_track.stl",
+      "scale": "1:11738",
+      "footprint_mm": [
+        150.0,
+        91.61
+      ],
+      "height_mm": [
+        0.0,
+        4.166
+      ],
+      "track_relief_mm": 1.058,
+      "orientation": "official-f1-map",
+      "official_rot_deg": -91.5,
+      "official_reflect": false,
+      "z_scale": "1x true-scale (isotropic, identical to XY)",
+      "race_date": "2027-07-04",
+      "weekend": {
+        "start": "2027-07-02",
+        "end": "2027-07-04"
+      },
+      "sprint": true,
+      "sessions": [
+        {
+          "name": "Practice 1",
+          "date": "2027-07-02"
+        },
+        {
+          "name": "Sprint Qualifying",
+          "date": "2027-07-02"
+        },
+        {
+          "name": "Sprint",
+          "date": "2027-07-03"
+        },
+        {
+          "name": "Qualifying",
+          "date": "2027-07-03"
+        },
+        {
+          "name": "Race",
+          "date": "2027-07-04"
+        }
+      ]
+    },
+    {
+      "round": 11,
+      "country": "Austria",
+      "country_code": "at",
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "Red Bull Ring",
+      "location": "Spielberg",
+      "flag_svg": "flags/at.svg",
+      "stl": "11_red_bull_ring_track.stl",
+      "scale": "1:9034",
+      "footprint_mm": [
+        150.0,
+        86.63
+      ],
+      "height_mm": [
+        0.0,
+        9.79
+      ],
+      "track_relief_mm": 6.638,
+      "orientation": "official-f1-map",
+      "official_rot_deg": 8.69,
+      "official_reflect": false,
+      "z_scale": "1x true-scale (isotropic, identical to XY)",
+      "race_date": "2027-07-11",
+      "weekend": {
+        "start": "2027-07-09",
+        "end": "2027-07-11"
+      },
+      "sprint": false,
+      "sessions": [
+        {
+          "name": "Practice 1",
+          "date": "2027-07-09"
+        },
+        {
+          "name": "Practice 2",
+          "date": "2027-07-09"
+        },
+        {
+          "name": "Practice 3",
+          "date": "2027-07-10"
+        },
+        {
+          "name": "Qualifying",
+          "date": "2027-07-10"
+        },
+        {
+          "name": "Race",
+          "date": "2027-07-11"
+        }
+      ]
+    },
+    {
+      "round": 12,
+      "country": "Belgium",
+      "country_code": "be",
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "flag_svg": "flags/be.svg",
+      "stl": "12_spa_track.stl",
+      "scale": "1:13966",
+      "footprint_mm": [
+        142.43,
+        95.0
+      ],
+      "height_mm": [
+        0.0,
+        10.135
+      ],
+      "track_relief_mm": 7.469,
+      "orientation": "official-f1-map",
+      "official_rot_deg": 97.64,
+      "official_reflect": false,
+      "z_scale": "1x true-scale (isotropic, identical to XY)",
+      "race_date": "2027-07-25",
+      "weekend": {
+        "start": "2027-07-23",
+        "end": "2027-07-25"
+      },
+      "sprint": false,
+      "sessions": [
+        {
+          "name": "Practice 1",
+          "date": "2027-07-23"
+        },
+        {
+          "name": "Practice 2",
+          "date": "2027-07-23"
+        },
+        {
+          "name": "Practice 3",
+          "date": "2027-07-24"
+        },
+        {
+          "name": "Qualifying",
+          "date": "2027-07-24"
+        },
+        {
+          "name": "Race",
+          "date": "2027-07-25"
+        }
+      ]
+    },
+    {
+      "round": 13,
+      "country": "Hungary",
+      "country_code": "hu",
+      "grand_prix": "Hungarian Grand Prix",
+      "circuit": "Hungaroring",
+      "location": "Mogyorod",
+      "flag_svg": "flags/hu.svg",
+      "stl": "13_hungaroring_track.stl",
+      "scale": "1:10121",
+      "footprint_mm": [
+        99.9,
+        95.0
+      ],
+      "height_mm": [
+        0.0,
+        8.032
+      ],
+      "track_relief_mm": 3.764,
+      "orientation": "official-f1-map",
+      "official_rot_deg": -50.94,
+      "official_reflect": false,
+      "z_scale": "1x true-scale (isotropic, identical to XY)",
+      "race_date": "2027-08-01",
+      "weekend": {
+        "start": "2027-07-30",
+        "end": "2027-08-01"
+      },
+      "sprint": false,
+      "sessions": [
+        {
+          "name": "Practice 1",
+          "date": "2027-07-30"
+        },
+        {
+          "name": "Practice 2",
+          "date": "2027-07-30"
+        },
+        {
+          "name": "Practice 3",
+          "date": "2027-07-31"
+        },
+        {
+          "name": "Qualifying",
+          "date": "2027-07-31"
+        },
+        {
+          "name": "Race",
+          "date": "2027-08-01"
+        }
+      ]
+    },
+    {
+      "round": 14,
+      "country": "Italy",
+      "country_code": "it",
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Monza Circuit",
+      "location": "Monza",
+      "flag_svg": "flags/it.svg",
+      "stl": "14_monza_track.stl",
+      "scale": "1:15417",
+      "footprint_mm": [
+        150.0,
+        76.9
+      ],
+      "height_mm": [
+        0.0,
+        4.254
+      ],
+      "track_relief_mm": 1.112,
+      "orientation": "official-f1-map",
+      "official_rot_deg": 95.09,
+      "official_reflect": false,
+      "z_scale": "1x true-scale (isotropic, identical to XY)",
+      "race_date": "2027-09-05",
+      "weekend": {
+        "start": "2027-09-03",
+        "end": "2027-09-05"
+      },
+      "sprint": true,
+      "sessions": [
+        {
+          "name": "Practice 1",
+          "date": "2027-09-03"
+        },
+        {
+          "name": "Sprint Qualifying",
+          "date": "2027-09-03"
+        },
+        {
+          "name": "Sprint",
+          "date": "2027-09-04"
+        },
+        {
+          "name": "Qualifying",
+          "date": "2027-09-04"
+        },
+        {
+          "name": "Race",
+          "date": "2027-09-05"
+        }
+      ]
+    },
+    {
+      "round": 15,
+      "country": "Spain",
+      "country_code": "es",
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Madring",
+      "location": "Madrid",
+      "flag_svg": "flags/es.svg",
+      "stl": "15_madrid_track.stl",
+      "scale": "1:12417",
+      "footprint_mm": [
+        150.0,
+        93.94
+      ],
+      "height_mm": [
+        0.0,
+        5.621
+      ],
+      "track_relief_mm": 2.432,
+      "orientation": "official-f1-map",
+      "official_rot_deg": -90.31,
+      "official_reflect": false,
+      "z_scale": "1x true-scale (isotropic, identical to XY)",
+      "race_date": "2027-09-12",
+      "weekend": {
+        "start": "2027-09-10",
+        "end": "2027-09-12"
+      },
+      "sprint": false,
+      "sessions": [
+        {
+          "name": "Practice 1",
+          "date": "2027-09-10"
+        },
+        {
+          "name": "Practice 2",
+          "date": "2027-09-10"
+        },
+        {
+          "name": "Practice 3",
+          "date": "2027-09-11"
+        },
+        {
+          "name": "Qualifying",
+          "date": "2027-09-11"
+        },
+        {
+          "name": "Race",
+          "date": "2027-09-12"
+        }
+      ]
+    },
+    {
+      "round": 16,
+      "country": "Azerbaijan",
+      "country_code": "az",
+      "grand_prix": "Azerbaijan Grand Prix",
+      "circuit": "Baku City Circuit",
+      "location": "Baku",
+      "flag_svg": "flags/az.svg",
+      "stl": "16_baku_track.stl",
+      "scale": "1:15051",
+      "footprint_mm": [
+        150.0,
+        90.53
+      ],
+      "height_mm": [
+        0.0,
+        5.166
+      ],
+      "track_relief_mm": 2.219,
+      "orientation": "official-f1-map",
+      "official_rot_deg": -55.04,
+      "official_reflect": false,
+      "z_scale": "1x true-scale (isotropic, identical to XY)",
+      "race_date": "2027-09-26",
+      "weekend": {
+        "start": "2027-09-24",
+        "end": "2027-09-26"
+      },
+      "sprint": false,
+      "sessions": [
+        {
+          "name": "Practice 1",
+          "date": "2027-09-24"
+        },
+        {
+          "name": "Practice 2",
+          "date": "2027-09-24"
+        },
+        {
+          "name": "Practice 3",
+          "date": "2027-09-25"
+        },
+        {
+          "name": "Qualifying",
+          "date": "2027-09-25"
+        },
+        {
+          "name": "Race",
+          "date": "2027-09-26"
+        }
+      ]
+    },
+    {
+      "round": 17,
+      "country": "Turkey",
+      "country_code": "tr",
+      "grand_prix": "Turkish Grand Prix",
+      "circuit": "Istanbul Park",
+      "location": "Istanbul",
+      "flag_svg": "flags/tr.svg",
+      "stl": "17_istanbul_track.stl",
+      "scale": "1:15124",
+      "footprint_mm": [
+        94.89,
+        95.0
+      ],
+      "height_mm": [
+        0.0,
+        5.536
+      ],
+      "track_relief_mm": 2.758,
+      "orientation": "official-f1-map",
+      "official_rot_deg": 3.18,
+      "official_reflect": false,
+      "z_scale": "1x true-scale (isotropic, identical to XY)",
+      "race_date": "2027-10-03",
+      "weekend": {
+        "start": "2027-10-01",
+        "end": "2027-10-03"
+      },
+      "sprint": false,
+      "sessions": [
+        {
+          "name": "Practice 1",
+          "date": "2027-10-01"
+        },
+        {
+          "name": "Practice 2",
+          "date": "2027-10-01"
+        },
+        {
+          "name": "Practice 3",
+          "date": "2027-10-02"
+        },
+        {
+          "name": "Qualifying",
+          "date": "2027-10-02"
+        },
+        {
+          "name": "Race",
+          "date": "2027-10-03"
+        }
+      ]
+    },
+    {
+      "round": 18,
+      "country": "Singapore",
+      "country_code": "sg",
+      "grand_prix": "Singapore Grand Prix",
+      "circuit": "Marina Bay Street Circuit",
+      "location": "Singapore",
+      "flag_svg": "flags/sg.svg",
+      "stl": "18_marina_bay_track.stl",
+      "scale": "1:10040",
+      "footprint_mm": [
+        146.22,
+        95.0
+      ],
+      "height_mm": [
+        0.0,
+        6.106
+      ],
+      "track_relief_mm": 3.258,
+      "orientation": "official-f1-map",
+      "official_rot_deg": -0.3,
+      "official_reflect": false,
+      "z_scale": "1x true-scale (isotropic, identical to XY)",
+      "race_date": "2027-10-10",
+      "weekend": {
+        "start": "2027-10-08",
+        "end": "2027-10-10"
+      },
+      "sprint": false,
+      "sessions": [
+        {
+          "name": "Practice 1",
+          "date": "2027-10-08"
+        },
+        {
+          "name": "Practice 2",
+          "date": "2027-10-08"
+        },
+        {
+          "name": "Practice 3",
+          "date": "2027-10-09"
+        },
+        {
+          "name": "Qualifying",
+          "date": "2027-10-09"
+        },
+        {
+          "name": "Race",
+          "date": "2027-10-10"
+        }
+      ]
+    },
+    {
+      "round": 19,
+      "country": "United States",
+      "country_code": "us",
+      "grand_prix": "United States Grand Prix",
+      "circuit": "Circuit of the Americas",
+      "location": "Austin, TX",
+      "flag_svg": "flags/us.svg",
+      "stl": "19_cota_track.stl",
+      "scale": "1:12886",
+      "footprint_mm": [
+        150.0,
+        73.29
+      ],
+      "height_mm": [
+        0.0,
+        5.642
+      ],
+      "track_relief_mm": 2.746,
+      "orientation": "official-f1-map",
+      "official_rot_deg": -7.64,
+      "official_reflect": false,
+      "z_scale": "1x true-scale (isotropic, identical to XY)",
+      "race_date": "2027-10-24",
+      "weekend": {
+        "start": "2027-10-22",
+        "end": "2027-10-24"
+      },
+      "sprint": false,
+      "sessions": [
+        {
+          "name": "Practice 1",
+          "date": "2027-10-22"
+        },
+        {
+          "name": "Practice 2",
+          "date": "2027-10-22"
+        },
+        {
+          "name": "Practice 3",
+          "date": "2027-10-23"
+        },
+        {
+          "name": "Qualifying",
+          "date": "2027-10-23"
+        },
+        {
+          "name": "Race",
+          "date": "2027-10-24"
+        }
+      ]
+    },
+    {
+      "round": 20,
+      "country": "Mexico",
+      "country_code": "mx",
+      "grand_prix": "Mexico City Grand Prix",
+      "circuit": "Autodromo Hermanos Rodriguez",
+      "location": "Mexico City",
+      "flag_svg": "flags/mx.svg",
+      "stl": "20_mexico_city_track.stl",
+      "scale": "1:10146",
+      "footprint_mm": [
+        147.42,
+        95.0
+      ],
+      "height_mm": [
+        0.0,
+        4.511
+      ],
+      "track_relief_mm": 1.837,
+      "orientation": "official-f1-map",
+      "official_rot_deg": 6.42,
+      "official_reflect": false,
+      "z_scale": "1x true-scale (isotropic, identical to XY)",
+      "race_date": "2027-10-31",
+      "weekend": {
+        "start": "2027-10-29",
+        "end": "2027-10-31"
+      },
+      "sprint": false,
+      "sessions": [
+        {
+          "name": "Practice 1",
+          "date": "2027-10-29"
+        },
+        {
+          "name": "Practice 2",
+          "date": "2027-10-29"
+        },
+        {
+          "name": "Practice 3",
+          "date": "2027-10-30"
+        },
+        {
+          "name": "Qualifying",
+          "date": "2027-10-30"
+        },
+        {
+          "name": "Race",
+          "date": "2027-10-31"
+        }
+      ]
+    },
+    {
+      "round": 21,
+      "country": "Brazil",
+      "country_code": "br",
+      "grand_prix": "Sao Paulo Grand Prix",
+      "circuit": "Interlagos Circuit",
+      "location": "Sao Paulo",
+      "flag_svg": "flags/br.svg",
+      "stl": "21_interlagos_track.stl",
+      "scale": "1:7274",
+      "footprint_mm": [
+        147.53,
+        95.0
+      ],
+      "height_mm": [
+        0.0,
+        8.725
+      ],
+      "track_relief_mm": 5.735,
+      "orientation": "official-f1-map",
+      "official_rot_deg": -90.38,
+      "official_reflect": false,
+      "z_scale": "1x true-scale (isotropic, identical to XY)",
+      "race_date": "2027-11-07",
+      "weekend": {
+        "start": "2027-11-05",
+        "end": "2027-11-07"
+      },
+      "sprint": true,
+      "sessions": [
+        {
+          "name": "Practice 1",
+          "date": "2027-11-05"
+        },
+        {
+          "name": "Sprint Qualifying",
+          "date": "2027-11-05"
+        },
+        {
+          "name": "Sprint",
+          "date": "2027-11-06"
+        },
+        {
+          "name": "Qualifying",
+          "date": "2027-11-06"
+        },
+        {
+          "name": "Race",
+          "date": "2027-11-07"
+        }
+      ]
+    },
+    {
+      "round": 22,
+      "country": "United States",
+      "country_code": "us",
+      "grand_prix": "Las Vegas Grand Prix",
+      "circuit": "Las Vegas Strip Circuit",
+      "location": "Paradise, NV",
+      "flag_svg": "flags/us.svg",
+      "stl": "22_las_vegas_track.stl",
+      "scale": "1:13354",
+      "footprint_mm": [
+        150.0,
+        93.24
+      ],
+      "height_mm": [
+        0.0,
+        3.921
+      ],
+      "track_relief_mm": 1.17,
+      "orientation": "official-f1-map",
+      "official_rot_deg": 88.41,
+      "official_reflect": false,
+      "z_scale": "1x true-scale (isotropic, identical to XY)",
+      "race_date": "2027-11-20",
+      "weekend": {
+        "start": "2027-11-18",
+        "end": "2027-11-20"
+      },
+      "sprint": false,
+      "sessions": [
+        {
+          "name": "Practice 1",
+          "date": "2027-11-18"
+        },
+        {
+          "name": "Practice 2",
+          "date": "2027-11-18"
+        },
+        {
+          "name": "Practice 3",
+          "date": "2027-11-19"
+        },
+        {
+          "name": "Qualifying",
+          "date": "2027-11-19"
+        },
+        {
+          "name": "Race",
+          "date": "2027-11-20"
+        }
+      ]
+    },
+    {
+      "round": 23,
+      "country": "Qatar",
+      "country_code": "qa",
+      "grand_prix": "Qatar Grand Prix",
+      "circuit": "Lusail International Circuit",
+      "location": "Lusail",
+      "flag_svg": "flags/qa.svg",
+      "stl": "23_lusail_track.stl",
+      "scale": "1:10472",
+      "footprint_mm": [
+        126.63,
+        95.0
+      ],
+      "height_mm": [
+        0.0,
+        3.545
+      ],
+      "track_relief_mm": 0.704,
+      "orientation": "official-f1-map",
+      "official_rot_deg": 60.81,
+      "official_reflect": false,
+      "z_scale": "1x true-scale (isotropic, identical to XY)",
+      "race_date": "2027-12-05",
+      "weekend": {
+        "start": "2027-12-03",
+        "end": "2027-12-05"
+      },
+      "sprint": true,
+      "sessions": [
+        {
+          "name": "Practice 1",
+          "date": "2027-12-03"
+        },
+        {
+          "name": "Sprint Qualifying",
+          "date": "2027-12-03"
+        },
+        {
+          "name": "Sprint",
+          "date": "2027-12-04"
+        },
+        {
+          "name": "Qualifying",
+          "date": "2027-12-04"
+        },
+        {
+          "name": "Race",
+          "date": "2027-12-05"
+        }
+      ]
+    },
+    {
+      "round": 24,
+      "country": "United Arab Emirates",
+      "country_code": "ae",
+      "grand_prix": "Abu Dhabi Grand Prix",
+      "circuit": "Yas Marina Circuit",
+      "location": "Abu Dhabi",
+      "flag_svg": "flags/ae.svg",
+      "stl": "24_yas_marina_track.stl",
+      "scale": "1:11983",
+      "footprint_mm": [
+        150.0,
+        64.31
+      ],
+      "height_mm": [
+        0.0,
+        3.523
+      ],
+      "track_relief_mm": 0.583,
+      "orientation": "official-f1-map",
+      "official_rot_deg": -97.59,
+      "official_reflect": false,
+      "z_scale": "1x true-scale (isotropic, identical to XY)",
+      "race_date": "2027-12-12",
+      "weekend": {
+        "start": "2027-12-10",
+        "end": "2027-12-12"
+      },
+      "sprint": true,
+      "sessions": [
+        {
+          "name": "Practice 1",
+          "date": "2027-12-10"
+        },
+        {
+          "name": "Sprint Qualifying",
+          "date": "2027-12-10"
+        },
+        {
+          "name": "Sprint",
+          "date": "2027-12-11"
+        },
+        {
+          "name": "Qualifying",
+          "date": "2027-12-11"
+        },
+        {
+          "name": "Race",
+          "date": "2027-12-12"
+        }
+      ]
+    }
+  ]
+}

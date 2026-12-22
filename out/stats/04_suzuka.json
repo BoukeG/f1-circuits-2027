@@ -1,0 +1,48 @@
+{
+  "round": 4,
+  "circuit": "suzuka",
+  "country": "Japan",
+  "grand_prix": "Japanese Grand Prix",
+  "mode": "track-skyline-vector-ribbon",
+  "orientation": "official-f1-map",
+  "official_rot_deg": 0.0,
+  "official_reflect": true,
+  "scale": "1:13542",
+  "footprint_mm": [
+    150.0,
+    79.08
+  ],
+  "height_mm": [
+    0.0,
+    6.083
+  ],
+  "track_relief_mm": 3.178,
+  "ribbon_width_mm": [
+    4.0,
+    4.0
+  ],
+  "top_slope_deg_p50_p95_max": [
+    1.4,
+    5.0,
+    19.6
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "euler": 0,
+  "volume_cm3": 8.273,
+  "triangles": 14104,
+  "exaggeration": 1.0,
+  "horizontal_edge_fraction_pct": 100.0,
+  "self_crossing": true,
+  "stl": "out/04_suzuka_track.stl",
+  "real_length_km": 5.812,
+  "crossing": {
+    "upper_lift_mm": 1.2,
+    "ramp_mm": 25.0,
+    "ray_z_levels": [
+      6.083,
+      4.892,
+      0.0
+    ]
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "bahrain": {
+    "rot_deg": 93.25,
+    "reflect": false,
+    "residual": 0.0949,
+    "svg": "minimal/black-outline/bahrain-1.svg"
+  },
+  "jeddah": {
+    "rot_deg": 110.79,
+    "reflect": false,
+    "residual": 0.009,
+    "svg": "minimal/black-outline/jeddah-1.svg"
+  },
+  "albert_park": {
+    "rot_deg": 44.84,
+    "reflect": false,
+    "residual": 0.0046,
+    "svg": "f1-orientation/minimal/black-outline/melbourne-2.svg"
+  },
+  "suzuka": {
+    "rot_deg": 0.0,
+    "reflect": true,
+    "residual": 0.0,
+    "svg": "f1-orientation/minimal/black-outline/suzuka-2.svg"
+  },
+  "shanghai": {
+    "rot_deg": -123.14,
+    "reflect": false,
+    "residual": 0.0485,
+    "svg": "f1-orientation/minimal/black-outline/shanghai-1.svg"
+  },
+  "miami": {
+    "rot_deg": 17.77,
+    "reflect": false,
+    "residual": 0.0365,
+    "svg": "f1-orientation/minimal/black-outline/miami-1.svg"
+  },
+  "montreal": {
+    "rot_deg": 54.12,
+    "reflect": false,
+    "residual": 0.0101,
+    "svg": "f1-orientation/minimal/black-outline/montreal-6.svg"
+  },
+  "monaco": {
+    "rot_deg": -43.5,
+    "reflect": false,
+    "residual": 0.0159,
+    "svg": "f1-orientation/minimal/black-outline/monaco-6.svg"
+  },
+  "portimao": {
+    "rot_deg": 89.98,
+    "reflect": false,
+    "residual": 0.0182,
+    "svg": "minimal/black-outline/portimao-1.svg"
+  },
+  "silverstone": {
+    "rot_deg": -91.5,
+    "reflect": false,
+    "residual": 0.0128,
+    "svg": "f1-orientation/minimal/black-outline/silverstone-8.svg"
+  },
+  "red_bull_ring": {
+    "rot_deg": 8.69,
+    "reflect": false,
+    "residual": 0.0459,
+    "svg": "f1-orientation/minimal/black-outline/spielberg-3.svg"
+  },
+  "spa": {
+    "rot_deg": 97.64,
+    "reflect": false,
+    "residual": 0.0108,
+    "svg": "f1-orientation/minimal/black-outline/spa-francorchamps-4.svg"
+  },
+  "hungaroring": {
+    "rot_deg": -50.94,
+    "reflect": false,
+    "residual": 0.0128,
+    "svg": "f1-orientation/minimal/black-outline/hungaroring-3.svg"
+  },
+  "monza": {
+    "rot_deg": 95.09,
+    "reflect": false,
+    "residual": 0.0064,
+    "svg": "f1-orientation/minimal/black-outline/monza-7.svg"
+  },
+  "madrid": {
+    "rot_deg": -90.31,
+    "reflect": false,
+    "residual": 0.0281,
+    "svg": "f1-orientation/minimal/black-outline/madring-1.svg"
+  },
+  "baku": {
+    "rot_deg": -55.04,
+    "reflect": false,
+    "residual": 0.0649,
+    "svg": "f1-orientation/minimal/black-outline/baku-1.svg"
+  },
+  "istanbul": {
+    "rot_deg": 3.18,
+    "reflect": false,
+    "residual": 0.0351,
+    "svg": "minimal/black-outline/istanbul-1.svg"
+  },
+  "marina_bay": {
+    "rot_deg": -0.3,
+    "reflect": false,
+    "residual": 0.0172,
+    "svg": "f1-orientation/minimal/black-outline/marina-bay-4.svg"
+  },
+  "cota": {
+    "rot_deg": -7.64,
+    "reflect": false,
+    "residual": 0.0412,
+    "svg": "f1-orientation/minimal/black-outline/austin-1.svg"
+  },
+  "mexico_city": {
+    "rot_deg": 6.42,
+    "reflect": false,
+    "residual": 0.0471,
+    "svg": "f1-orientation/minimal/black-outline/mexico-city-3.svg"
+  },
+  "interlagos": {
+    "rot_deg": -90.38,
+    "reflect": false,
+    "residual": 0.0177,
+    "svg": "f1-orientation/minimal/black-outline/interlagos-2.svg"
+  },
+  "las_vegas": {
+    "rot_deg": 88.41,
+    "reflect": false,
+    "residual": 0.0327,
+    "svg": "f1-orientation/minimal/black-outline/las-vegas-1.svg"
+  },
+  "lusail": {
+    "rot_deg": 60.81,
+    "reflect": false,
+    "residual": 0.0179,
+    "svg": "f1-orientation/minimal/black-outline/lusail-1.svg"
+  },
+  "yas_marina": {
+    "rot_deg": -97.59,
+    "reflect": false,
+    "residual": 0.0157,
+    "svg": "f1-orientation/minimal/black-outline/yas-marina-2.svg"
+  }
+}

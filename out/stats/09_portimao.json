@@ -1,0 +1,39 @@
+{
+  "round": 9,
+  "circuit": "portimao",
+  "country": "Portugal",
+  "grand_prix": "Portuguese Grand Prix",
+  "mode": "track-skyline-vector-ribbon",
+  "orientation": "official-f1-map",
+  "official_rot_deg": 89.98,
+  "official_reflect": false,
+  "scale": "1:7880",
+  "footprint_mm": [
+    150.0,
+    90.36
+  ],
+  "height_mm": [
+    0.0,
+    7.811
+  ],
+  "track_relief_mm": 3.943,
+  "ribbon_width_mm": [
+    4.0,
+    4.0
+  ],
+  "top_slope_deg_p50_p95_max": [
+    1.7,
+    4.7,
+    57.5
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "euler": 0,
+  "volume_cm3": 13.324,
+  "triangles": 19384,
+  "exaggeration": 1.0,
+  "horizontal_edge_fraction_pct": 100.0,
+  "self_crossing": false,
+  "stl": "out/09_portimao_track.stl",
+  "real_length_km": 4.647
+}
