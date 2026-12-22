@@ -109,6 +109,7 @@ pip install -r requirements.txt
 python scripts/build_official.py     # 24 STLs + out/stats/*.json
 python scripts/build_calendar.py     # out/calendar_2027.json
 python scripts/audit_official.py     # verify all STLs, refresh calendar fields
+python scripts/verify_calendar.py    # check dates/sprints vs the official F1 calendar
 python scripts/fetch_flags.py        # out/flags/*.svg (skips existing)
 python scripts/render_official.py    # out/overview_2027.png
 
@@ -155,10 +156,13 @@ Build a single circuit by slug: `python scripts/build_official.py spa suzuka`.
 
 ## Caveats
 
-- **Calendar dates are provisional.** Session dates are auto-derived assuming a
-  Sunday race (Fri practice, Sat qualifying, Sun race); sprint weekends differ.
-  Verify against official FIA announcements — special cases such as a Saturday
-  Las Vegas race may need manual adjustment.
+- **Calendar verified against the official announcement.** Race dates, weekend
+  ranges and the 10 sprint flags match the FIA-approved 2027 calendar published
+  by Formula 1 on 16 September 2026 (checked 22 December 2026 against
+  formula1.com, RaceFans and PlanetF1). Session dates are *derived* from the
+  standard weekend format, not official timetables — Las Vegas is a Saturday
+  night race (Thu/Fri sessions). Press reports note contingency caveats for the
+  four Middle East rounds; the dates here are the calendar as published.
 - **Monaco & Baku fuse at tight pinches.** At a constant 4 mm ribbon the Monaco
   hairpin (~1.45 mm clearance) and Baku old-city pinch (~0.61 mm) self-touch and
   merge into one body. This is intentional (uniform width was chosen over tapered

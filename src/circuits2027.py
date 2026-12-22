@@ -1,10 +1,13 @@
 """Canonical 2027 F1 calendar registry (24 rounds).
-Source: Wikipedia 2027 Formula One World Championship + formula1.com (confirmed
-24-round season, Bahrain 14 Mar -> Abu Dhabi 12 Dec 2027).
+Source: official FIA/F1 2027 calendar (WMSC-approved, announced 2026-09-16,
+formula1.com/en/racing/2027). Race dates, weekend ranges and sprint flags
+verified against it on 2026-12-22. Bahrain 14 Mar -> Abu Dhabi 12 Dec 2027;
+Las Vegas is a Saturday night race (20 Nov). Sprint rounds (10): 1,3,4,7,8,
+10,14,21,23,24.
 GeoJSON mapping verified by centroid against bacinger/f1-circuits.
 south=True -> EPSG:327xx (southern hemisphere UTM): Melbourne, Interlagos.
 """
-# round, slug, country, iso, grand_prix, circuit, location, geojson, utm, south, race(Sun), sprint
+# round, slug, country, iso, grand_prix, circuit, location, geojson, utm, south, race_date (local), sprint
 ROUNDS = [
     (1,  "bahrain",      "Bahrain",              "bh", "Bahrain Grand Prix",        "Bahrain International Circuit",   "Sakhir",            "bh-2002", 39, False, "2027-03-14", True),
     (2,  "jeddah",       "Saudi Arabia",         "sa", "Saudi Arabian Grand Prix",  "Jeddah Corniche Circuit",         "Jeddah",            "sa-2021", 37, False, "2027-03-21", False),

@@ -1,7 +1,7 @@
 {
   "season": 2027,
   "rounds": 24,
-  "source": "2027 Formula One World Championship calendar (24 rounds). Race dates from the published calendar; session dates auto-derived (see notes).",
+  "source": "Official 2027 FIA Formula One World Championship calendar (24 rounds, WMSC-approved, announced 2026-09-16 via formula1.com/en/racing/2027). Race dates, weekend ranges and sprint flags verified against it on 2026-12-22; session dates derived from the standard weekend format (see notes).",
   "generated": "2026-12-22",
   "envelope_mm": [
     150,
@@ -9,7 +9,7 @@
   ],
   "ribbon_width_mm": 4.0,
   "z_scale": "1x true-scale, isotropic (same ratio as XY); a 2.6 mm plinth sits under the relief",
-  "notes": "All tracks in official F1 map orientation, uniform 4 mm ribbon, true-scale 1x relief. Suzuka keeps a +1.2 mm figure-8 crossing lift. Session dates assume a Sunday race (Fri FP1/FP2, Sat FP3/Qualifying, Sun Race); sprint weekends use Fri FP1/Sprint Qualifying, Sat Sprint/Qualifying. PROVISIONAL: verify against official FIA announcements - special cases (e.g. a Saturday Las Vegas race) may need manual adjustment.",
+  "notes": "All tracks in official F1 map orientation, uniform 4 mm ribbon, true-scale 1x relief. Suzuka keeps a +1.2 mm figure-8 crossing lift. Session dates are DERIVED, not official timetables: standard weekends Fri FP1/FP2, Sat FP3/Qualifying, Sun Race; sprint weekends Fri FP1/Sprint Qualifying, Sat Sprint/Qualifying, Sun Race. Las Vegas is a Saturday night race (Thu FP1/FP2, Fri FP3/Qualifying, Sat Race). All dates local. Press reports note contingency caveats for the four Middle East rounds (Bahrain, Saudi Arabia, Qatar, Abu Dhabi) due to the regional situation; dates here are the calendar as officially published.",
   "events": [
     {
       "round": 1,

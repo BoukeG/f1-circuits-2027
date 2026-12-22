@@ -1,8 +1,8 @@
 PY ?= python
 
-.PHONY: all fetch align build audit calendar flags poster clean
+.PHONY: all fetch align build audit calendar verify flags poster clean
 
-all: build calendar audit flags poster
+all: build calendar audit verify flags poster
 
 fetch:            ## re-download centerlines + DEMs from public sources (network)
 	$(PY) src/fetch_data.py
@@ -15,6 +15,9 @@ build:            ## build all 24 official-oriented STLs + stats
 
 audit:            ## verify every STL on disk; refresh calendar fields
 	$(PY) scripts/audit_official.py
+
+verify:           ## check calendar dates/sprints vs the official F1 announcement
+	$(PY) scripts/verify_calendar.py
 
 calendar:         ## assemble out/calendar_2027.json
 	$(PY) scripts/build_calendar.py
