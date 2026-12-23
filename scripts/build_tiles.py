@@ -1,66 +1,101 @@
 #!/usr/bin/env python3
-"""Generate the 24 country/city/date label tiles for the 2027 board.
+"""Generate the 24 F1-2027 calendar date tiles (country + city + date).
 
-Each tile -> three colour-separated STLs (load as 3 parts in Bambu Studio and
-assign one filament each):
-  *_red.stl    country name        -> red   (#F72323)
-  *_white.stl  date + city lines   -> white (#FFFFFF)
-  *_black.stl  connector frame     -> black (#000000)
-plus a *_combined.stl (all bodies) and a front-view preview PNG.
-
-Print facedown on textured PEI: the flat letter-top face is at z=0, letters rise
-to z=5, the 1 mm black frame bridges the letter backs at z=4..5. Support-free.
+Each tile is three left-aligned lines in the original's per-line styles:
+  red country (bold upright), white date (light italic), white city (medium).
+A thin BLACK LADDER BAND (one rail through each line + vertical posts) links all
+the letters at the back, exactly like the original 3MF connector frame. Every
+tile is scaled to fit an 80 x 35 mm window. Outputs to out/dates:
+  - <slug>_red.stl / _white.stl / _black.stl  (per-colour, for AMS)
+  - <slug>.stl                                 (combined, for a geometry check)
+  - <slug>_preview.png, montage_dates.png, results.json
 
 Usage: python scripts/build_tiles.py
 """
 import json
-from pathlib import Path
 import trimesh
 import tile_text as T
 
-OUT = T.ROOT / "out" / "tiles2027"
+OUT = T.ROOT / "out" / "dates"
 OUT.mkdir(parents=True, exist_ok=True)
 CAL = json.load(open(T.ROOT / "out" / "calendar_2027.json"))
 
 
-def build_tile(ev):
+def tile_polys(ev):
+    """Return (cp, dp, yp, band, C, slug, dk, tb) for an event — also used by verify."""
     r = ev["round"]
     country, city = T.DISP[r]
     dk = T.datestr(ev["weekend"]["start"], ev["weekend"]["end"])
     w1 = T.line_bbox(T.layout_line(country, 1.0, role="country"))
-    C = min(T.CAP_MAX, T.WIDTH_TARGET / (w1[2] - w1[0])) * T.TILE_SCALE
-    dcap = C / T.COUNTRY_RATIO
-    ycap = C * T.CITY_RATIO
+    C0 = min(T.CAP_MAX, T.WIDTH_TARGET / (w1[2] - w1[0])) * T.TILE_SCALE
+    d0, y0 = C0 / T.COUNTRY_RATIO, C0 * T.CITY_RATIO
     if r == 10:                      # original UK: long country shrinks, date/city stay readable
-        dcap, ycap = 6.82 * T.TILE_SCALE, 7.22 * T.TILE_SCALE
-    cp = T.place_line(T.layout_line(country, C, role="country"), T.MARGIN, 0.0)
-    dp = T.place_line(T.layout_line(dk, dcap, role="date"), T.MARGIN, 0.71 * C + dcap / 2)
-    yp = T.place_line(T.layout_line(city, ycap, role="city"), T.MARGIN, -(0.75 * C + ycap / 2))
+        d0, y0 = 6.82 * T.TILE_SCALE, 7.22 * T.TILE_SCALE
+
+    def lay(C, d, y):
+        cp = T.place_line(T.layout_line(country, C, role="country"), T.MARGIN, 0.0)
+        dp = T.place_line(T.layout_line(dk, d, role="date"), T.MARGIN, 0.71 * C + d / 2)
+        yp = T.place_line(T.layout_line(city, y, role="city"), T.MARGIN, -(0.75 * C + y / 2))
+        return cp, dp, yp
+
+    cp, dp, yp = lay(C0, d0, y0)
     tb = T.line_bbox(cp + dp + yp)
-    txt_w, txt_h = tb[2] - tb[0], tb[3] - tb[1]
-    fp = T.frame_poly()
-    fp = T.affinity.scale(fp, xfact=txt_w * 0.964, yfact=txt_h * 0.797, origin=(0, 0))
-    fp = T.affinity.translate(fp, xoff=(tb[0] + tb[2]) / 2, yoff=(tb[1] + tb[3]) / 2)
+    fit = min(1.0, (T.WIN_W - 2 * T.MARGIN) / (tb[2] - tb[0]),
+              (T.WIN_H - 2 * T.MARGIN) / (tb[3] - tb[1]))
+    C, d, y = C0 * fit, d0 * fit, y0 * fit
+    cp, dp, yp = lay(C, d, y)
+    band = T.make_band(cp, dp, yp, C)
+    tb = T.line_bbox(cp + dp + yp)
+    slug = f"{r:02d}_{country.lower().replace(' ', '_')}_{city.lower().replace(' ', '_')}"
+    return cp, dp, yp, band, C, slug, dk, tb
+
+
+def build_tile(ev):
+    cp, dp, yp, band, C, slug, dk, tb = tile_polys(ev)
     red = T.extrude(cp, 0, T.LETTER_H)
     white = T.extrude(dp + yp, 0, T.LETTER_H)
-    black = T.extrude([fp], T.LETTER_H - T.FRAME_H, T.LETTER_H)
-    slug = f"{r:02d}_{country.lower().replace(' ', '_')}_{city.lower().replace(' ', '_')}"
-    for mesh, suffix in [(red, "red"), (white, "white"), (black, "black")]:
-        if mesh is not None:
-            mesh.export(OUT / f"{slug}_{suffix}.stl")
-    trimesh.util.concatenate([m for m in (red, white, black) if m is not None]).export(
-        OUT / f"{slug}_combined.stl")
-    T.preview([(cp, T.RED), (dp + yp, T.WHITE)], OUT / f"{r:02d}_preview.png",
-              f"R{r} {country} / {city} / {dk}  (C={C:.2f})")
-    return r, country, dk, round(C, 2), round(txt_w + 2 * T.MARGIN, 2), round(txt_h + 2 * T.MARGIN, 2)
+    black = T.extrude(band, T.LETTER_H - T.FRAME_H, T.LETTER_H)
+    red.export(OUT / f"{slug}_red.stl")
+    white.export(OUT / f"{slug}_white.stl")
+    black.export(OUT / f"{slug}_black.stl")
+    trimesh.util.concatenate([red, white, black]).export(OUT / f"{slug}.stl")
+    T.preview([(band, T.BLACK), (cp, T.RED), (dp + yp, T.WHITE)],
+              OUT / f"{ev['round']:02d}_preview.png",
+              f"{ev['round']:02d} {T.DISP[ev['round']][0]} / {T.DISP[ev['round']][1]} / {dk}  "
+              f"({tb[2]-tb[0]+2*T.MARGIN:.1f}x{tb[3]-tb[1]+2*T.MARGIN:.1f}mm)")
+    return {"round": ev["round"], "country": T.DISP[ev["round"]][0], "city": T.DISP[ev["round"]][1],
+            "date": dk, "country_cap": round(C, 2),
+            "tile_w": round(tb[2] - tb[0] + 2 * T.MARGIN, 2),
+            "tile_h": round(tb[3] - tb[1] + 2 * T.MARGIN, 2), "slug": slug}
+
+
+def montage():
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    import matplotlib.image as mpimg
+    fig, axs = plt.subplots(4, 6, figsize=(18, 10), facecolor="#0a0a0a")
+    for i, ax in enumerate(axs.flat):
+        ax.axis("off")
+        if i < 24:
+            ax.imshow(mpimg.imread(OUT / f"{i+1:02d}_preview.png"))
+    fig.suptitle("F1 2027 calendar date tiles — fit 80x35mm, black ladder band links each tile",
+                 color="white", fontsize=13)
+    fig.tight_layout(rect=[0, 0, 1, 0.97])
+    fig.savefig(OUT / "montage_dates.png", dpi=110, facecolor="#0a0a0a")
+    plt.close(fig)
 
 
 def main():
-    rows = [build_tile(ev) for ev in CAL["events"]]
-    for r, country, dk, C, w, h in rows:
-        print(f"R{r:02d} {country:14s} {dk:13s} C={C:5.2f} tile={w:6.2f}x{h:5.2f}")
-    json.dump(rows, open(OUT / "results.json", "w"))
-    print(f"done {len(rows)} tiles -> {OUT}")
+    res = sorted([build_tile(ev) for ev in CAL["events"]], key=lambda x: x["round"])
+    json.dump(res, open(OUT / "results.json", "w"), indent=1)
+    montage()
+    over = [x["slug"] for x in res if x["tile_w"] > T.WIN_W or x["tile_h"] > T.WIN_H]
+    for x in res:
+        print(f"R{x['round']:02d} {x['country']:14s} {x['date']:13s} cap={x['country_cap']:5.2f} "
+              f"tile={x['tile_w']}x{x['tile_h']}")
+    print("OVER 80x35:", over if over else "NONE — all fit")
+    print("saved montage_dates.png + results.json ->", OUT)
 
 
 if __name__ == "__main__":

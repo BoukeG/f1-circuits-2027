@@ -85,6 +85,13 @@ Calendar 2024 board:
 - Regenerate with `make tiles` / `make year` (self-contained; see
   [`out/tiles2027/README.md`](out/tiles2027/README.md) for printing/assembly).
 
+**Final print-ready date tiles** are in [`out/dates/`](out/dates/): the same 24
+tiles, each **fitted to an 80 × 35 mm window** and linked by a **thin black ladder
+band** (a rail through every text line + vertical posts, generated per tile like the
+original connector). Per-colour STLs (red/white/black) + a combined STL per tile,
+all watertight. See [`out/dates/README.md`](out/dates/README.md) and
+`out/dates/band_check.png`.
+
 > The tile glyph outlines are derived from RaKa3D's **CC BY-NC** MakerWorld
 > model and are for **personal, non-commercial use only** — they are *not*
 > covered by the repo's MIT licence (the track ribbons are).

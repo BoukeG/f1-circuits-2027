@@ -1,0 +1,242 @@
+[
+ {
+  "round": 1,
+  "country": "BAHRAIN",
+  "city": "SAKHIR",
+  "date": "12-14 MAR",
+  "country_cap": 9.77,
+  "tile_w": 71.5,
+  "tile_h": 28.74,
+  "slug": "01_bahrain_sakhir"
+ },
+ {
+  "round": 2,
+  "country": "SAUDI ARABIA",
+  "city": "JEDDAH",
+  "date": "19-21 MAR",
+  "country_cap": 6.27,
+  "tile_w": 71.5,
+  "tile_h": 18.57,
+  "slug": "02_saudi_arabia_jeddah"
+ },
+ {
+  "round": 3,
+  "country": "AUSTRALIA",
+  "city": "MELBOURNE",
+  "date": "02-04 APR",
+  "country_cap": 7.71,
+  "tile_w": 71.5,
+  "tile_h": 22.77,
+  "slug": "03_australia_melbourne"
+ },
+ {
+  "round": 4,
+  "country": "JAPAN",
+  "city": "SUZUKA",
+  "date": "09-11 APR",
+  "country_cap": 10.8,
+  "tile_w": 59.27,
+  "tile_h": 31.74,
+  "slug": "04_japan_suzuka"
+ },
+ {
+  "round": 5,
+  "country": "CHINA",
+  "city": "SHANGHAI",
+  "date": "16-18 APR",
+  "country_cap": 10.8,
+  "tile_w": 67.84,
+  "tile_h": 31.73,
+  "slug": "05_china_shanghai"
+ },
+ {
+  "round": 6,
+  "country": "USA",
+  "city": "MIAMI",
+  "date": "30 APR-02 MAY",
+  "country_cap": 9.29,
+  "tile_w": 80.0,
+  "tile_h": 27.36,
+  "slug": "06_usa_miami"
+ },
+ {
+  "round": 7,
+  "country": "CANADA",
+  "city": "MONTREAL",
+  "date": "21-23 MAY",
+  "country_cap": 10.29,
+  "tile_w": 71.5,
+  "tile_h": 30.26,
+  "slug": "07_canada_montreal"
+ },
+ {
+  "round": 8,
+  "country": "MONACO",
+  "city": "MONACO",
+  "date": "04-06 JUN",
+  "country_cap": 9.84,
+  "tile_w": 71.5,
+  "tile_h": 28.98,
+  "slug": "08_monaco_monaco"
+ },
+ {
+  "round": 9,
+  "country": "PORTUGAL",
+  "city": "PORTIMAO",
+  "date": "18-20 JUN",
+  "country_cap": 8.19,
+  "tile_w": 71.5,
+  "tile_h": 24.17,
+  "slug": "09_portugal_portimao"
+ },
+ {
+  "round": 10,
+  "country": "UNITED KINGDOM",
+  "city": "SILVERSTONE",
+  "date": "02-04 JUL",
+  "country_cap": 5.02,
+  "tile_w": 71.5,
+  "tile_h": 20.42,
+  "slug": "10_united_kingdom_silverstone"
+ },
+ {
+  "round": 11,
+  "country": "AUSTRIA",
+  "city": "SPIELBERG",
+  "date": "09-11 JUL",
+  "country_cap": 9.96,
+  "tile_w": 71.5,
+  "tile_h": 29.28,
+  "slug": "11_austria_spielberg"
+ },
+ {
+  "round": 12,
+  "country": "BELGIUM",
+  "city": "SPA",
+  "date": "23-25 JUL",
+  "country_cap": 9.97,
+  "tile_w": 71.5,
+  "tile_h": 29.27,
+  "slug": "12_belgium_spa"
+ },
+ {
+  "round": 13,
+  "country": "HUNGARY",
+  "city": "BUDAPEST",
+  "date": "30 JUL-01 AUG",
+  "country_cap": 8.82,
+  "tile_w": 71.5,
+  "tile_h": 26.0,
+  "slug": "13_hungary_budapest"
+ },
+ {
+  "round": 14,
+  "country": "ITALY",
+  "city": "MONZA",
+  "date": "03-05 SEP",
+  "country_cap": 10.8,
+  "tile_w": 59.76,
+  "tile_h": 31.73,
+  "slug": "14_italy_monza"
+ },
+ {
+  "round": 15,
+  "country": "SPAIN",
+  "city": "MADRID",
+  "date": "10-12 SEP",
+  "country_cap": 10.8,
+  "tile_w": 56.84,
+  "tile_h": 31.73,
+  "slug": "15_spain_madrid"
+ },
+ {
+  "round": 16,
+  "country": "AZERBAIJAN",
+  "city": "BAKU",
+  "date": "24-26 SEP",
+  "country_cap": 7.0,
+  "tile_w": 71.5,
+  "tile_h": 20.72,
+  "slug": "16_azerbaijan_baku"
+ },
+ {
+  "round": 17,
+  "country": "TURKEY",
+  "city": "ISTANBUL",
+  "date": "01-03 OCT",
+  "country_cap": 10.8,
+  "tile_w": 70.43,
+  "tile_h": 31.73,
+  "slug": "17_turkey_istanbul"
+ },
+ {
+  "round": 18,
+  "country": "SINGAPORE",
+  "city": "SINGAPORE",
+  "date": "08-10 OCT",
+  "country_cap": 7.68,
+  "tile_w": 71.5,
+  "tile_h": 22.66,
+  "slug": "18_singapore_singapore"
+ },
+ {
+  "round": 19,
+  "country": "USA",
+  "city": "AUSTIN",
+  "date": "22-24 OCT",
+  "country_cap": 10.8,
+  "tile_w": 59.25,
+  "tile_h": 31.76,
+  "slug": "19_usa_austin"
+ },
+ {
+  "round": 20,
+  "country": "MEXICO",
+  "city": "MEXICO CITY",
+  "date": "29-31 OCT",
+  "country_cap": 10.73,
+  "tile_w": 80.0,
+  "tile_h": 31.5,
+  "slug": "20_mexico_mexico_city"
+ },
+ {
+  "round": 21,
+  "country": "BRAZIL",
+  "city": "SAO PAULO",
+  "date": "05-07 NOV",
+  "country_cap": 10.8,
+  "tile_w": 71.85,
+  "tile_h": 31.73,
+  "slug": "21_brazil_sao_paulo"
+ },
+ {
+  "round": 22,
+  "country": "USA",
+  "city": "LAS VEGAS",
+  "date": "18-20 NOV",
+  "country_cap": 10.8,
+  "tile_w": 69.59,
+  "tile_h": 31.73,
+  "slug": "22_usa_las_vegas"
+ },
+ {
+  "round": 23,
+  "country": "QATAR",
+  "city": "LUSAIL",
+  "date": "03-05 DEC",
+  "country_cap": 10.8,
+  "tile_w": 60.38,
+  "tile_h": 31.73,
+  "slug": "23_qatar_lusail"
+ },
+ {
+  "round": 24,
+  "country": "ABU DHABI",
+  "city": "YAS MARINA",
+  "date": "10-12 DEC",
+  "country_cap": 8.22,
+  "tile_w": 71.5,
+  "tile_h": 24.23,
+  "slug": "24_abu_dhabi_yas_marina"
+ }
+]

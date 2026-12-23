@@ -13,7 +13,7 @@ import numpy as np
 import trimesh
 from shapely.ops import unary_union
 from shapely import affinity
-from shapely.geometry import Polygon
+from shapely.geometry import Polygon, box
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -34,6 +34,10 @@ FRAME_H = 1.0        # black frame thickness (mm)
 COUNTRY_RATIO = 1.43 # country_cap / date_cap
 CITY_RATIO = 0.74    # city_cap / country_cap
 TILE_SCALE = 0.90    # overall size trim (Bouke: "a bit too big in total")
+WIN_W = 80.0         # tile must fit this window (mm)
+WIN_H = 35.0
+BAND_W_FRAC = 0.18   # black ladder bar width as fraction of country cap
+BAND_MIN = 1.2       # min bar width (mm) so small tiles stay sturdy
 
 # 2027 display names (match the original board's naming conventions)
 DISP = {1: ("BAHRAIN", "SAKHIR"), 2: ("SAUDI ARABIA", "JEDDAH"), 3: ("AUSTRALIA", "MELBOURNE"),
@@ -68,6 +72,28 @@ def real_poly(ch, cap, role="country"):
 
 def frame_poly():
     return unary_union([Polygon(g["ext"], g["holes"]) for g in FRAME])
+
+
+def make_band(cp, dp, yp, C):
+    """Thin black ladder linking the three text lines, like the original 3MF.
+
+    One horizontal rail through the mid-height of each line (spanning the full
+    tile width so it passes behind EVERY letter), plus left/centre/right vertical
+    posts tying the rails into one connected grid. Returns a LIST of simple
+    rectangles (rails + posts); extruding each separately keeps every body
+    watertight (a single holey-union polygon extrudes non-manifold). The bars
+    overlap, so they print as one connected band at z = LETTER_H-FRAME_H..LETTER_H.
+    """
+    xmin, ymin, xmax, ymax = line_bbox(cp + dp + yp)
+    bw = max(BAND_MIN, BAND_W_FRAC * C)
+    rects = []
+    for line in (dp, cp, yp):
+        b = line_bbox(line)
+        cy = (b[1] + b[3]) / 2
+        rects.append(box(xmin, cy - bw / 2, xmax, cy + bw / 2))
+    for px in (xmin, (xmin + xmax) / 2 - bw / 2, xmax - bw):
+        rects.append(box(px, ymin, px + bw, ymax))
+    return rects
 
 
 def layout_line(text, cap, role="country"):
