@@ -24,18 +24,23 @@ F1 season calendar board, matching the typography of RaKa3D's
 
 ## Design (measured from the original 3MF)
 
-- Typeface: **F1 Display Bold with rounded/filleted corners**. The real glyph
-  outlines are reused verbatim, so letterforms match the original exactly.
+- Typeface: **F1 Display rounded**, with a *different style per line* (as in the
+  original): country = **bold upright**, date = **light italic** (digits *and*
+  month), city = **medium upright**. The real glyph outlines are extracted
+  per-line-style and reused verbatim, so letterforms/weights match the original.
 - Three left-aligned lines: white date (top), red country (middle, biggest),
   white city (bottom). Multi-word names keep a word gap.
 - Country cap-height = `min(12 mm, 79 mm / country-name-width)`; date cap =
-  country / 1.43; city cap ≈ country × 0.74. Tile width follows the longest line.
+  country / 1.43; city cap ≈ country × 0.74; whole tile trimmed ×0.90
+  (`TILE_SCALE`). Tile width follows the longest line.
 - Letters **5 mm** thick; black frame **1 mm** thick at the back, bridging the
   letter bottoms. Whole tile ≈ 79 × 27 mm (varies per race, as in the original).
 - Date format: same-month weekend `DD-DD MON`, cross-month `DD MON-DD MON`
   (FP1 day → race day, from `out/calendar_2027.json`).
-- Year: cap **60 mm**, "2027" ≈ 229 mm wide, red, slashed zero, separate upright
-  digits (no backing bar, like the original "2024").
+- Year: cap **60 mm**, "2027" ≈ 246 mm wide, red, slashed zero, separate upright
+  bold digits (no backing bar, like the original "2024"). The source 3MF only
+  carries light-italic date digits, so the year digits are de-italicized and
+  thickened to country bold weight.
 
 ## Printing & assembly (Bambu X1 Carbon, AMS, 0.4 nozzle)
 

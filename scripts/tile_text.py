@@ -18,6 +18,7 @@ from shapely.geometry import Polygon
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 GL = json.load(open(DATA / "glyphlib.json"))
+ROLE_LIB = json.load(open(DATA / "glyphlib_roles.json"))  # per-line-style glyphs
 FRAME = json.load(open(DATA / "frame.json"))
 METRICS = json.load(open(DATA / "font_metrics.json"))["glyphs"]
 
@@ -32,6 +33,7 @@ LETTER_H = 5.0       # letter thickness (mm)
 FRAME_H = 1.0        # black frame thickness (mm)
 COUNTRY_RATIO = 1.43 # country_cap / date_cap
 CITY_RATIO = 0.74    # city_cap / country_cap
+TILE_SCALE = 0.90    # overall size trim (Bouke: "a bit too big in total")
 
 # 2027 display names (match the original board's naming conventions)
 DISP = {1: ("BAHRAIN", "SAKHIR"), 2: ("SAUDI ARABIA", "JEDDAH"), 3: ("AUSTRALIA", "MELBOURNE"),
@@ -53,8 +55,14 @@ def datestr(start, end):
     return f"{sd:02d} {MON[sm]}-{ed:02d} {MON[em]}"
 
 
-def real_poly(ch, cap):
-    p = unary_union([Polygon(g["ext"], g["holes"]) for g in GL[ch]])
+def real_poly(ch, cap, role="country"):
+    lib = ROLE_LIB.get(role, {})
+    if ch not in lib:                       # fallback: any role that has the glyph
+        for r in ("country", "city", "date"):
+            if ch in ROLE_LIB.get(r, {}):
+                lib = ROLE_LIB[r]
+                break
+    p = unary_union([Polygon(g["ext"], g["holes"]) for g in lib[ch]])
     return affinity.scale(p, xfact=cap, yfact=cap, origin=(0, 0))
 
 
@@ -62,12 +70,13 @@ def frame_poly():
     return unary_union([Polygon(g["ext"], g["holes"]) for g in FRAME])
 
 
-def layout_line(text, cap):
+def layout_line(text, cap, role="country"):
     """Lay out real rounded glyphs left-to-right using F1 Bold advances.
 
-    Returns a list of shapely (Multi)Polygons, baseline at y=0, starting x=0.
-    Each real glyph is bbox-centre aligned to where the F1 Bold glyph sits, so
-    spacing/kerning matches the original font metrics.
+    role selects the per-line glyph style: 'country' (bold upright),
+    'date' (light italic), 'city' (medium upright). Returns shapely
+    (Multi)Polygons, baseline at y=0, starting x=0; each real glyph is
+    bbox-centre aligned to where the F1 Bold glyph sits (spacing/kerning).
     """
     x = 0.0
     out = []
@@ -78,7 +87,7 @@ def layout_line(text, cap):
             continue
         fb = [v * cap for v in m["bbox_norm"]]
         fb = [fb[0] + x, fb[1], fb[2] + x, fb[3]]
-        rp = real_poly(ch, cap)
+        rp = real_poly(ch, cap, role)
         rb = rp.bounds
         dx = (fb[0] + fb[2]) / 2 - (rb[0] + rb[2]) / 2
         dy = (fb[1] + fb[3]) / 2 - (rb[1] + rb[3]) / 2

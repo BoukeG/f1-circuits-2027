@@ -108,7 +108,8 @@ scripts/
   build_year.py       # the "2027" year plate
 data/                 # cached inputs (centerline/DEM/profile .npz, reference SVGs,
                       #   official_orientation.json) so builds run offline;
-                      #   glyphlib.json / frame.json / font_metrics.json for tiles
+                      #   glyphlib.json / glyphlib_roles.json / frame.json /
+                      #   font_metrics.json for tiles
 out/                  # deliverables: 24 STLs, flags/, calendar JSON, poster PNG,
                       #   stats/ (per-track metadata), build_results.json,
                       #   tiles2027/ (label tiles + year plate)

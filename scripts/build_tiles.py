@@ -27,15 +27,15 @@ def build_tile(ev):
     r = ev["round"]
     country, city = T.DISP[r]
     dk = T.datestr(ev["weekend"]["start"], ev["weekend"]["end"])
-    w1 = T.line_bbox(T.layout_line(country, 1.0))
-    C = min(T.CAP_MAX, T.WIDTH_TARGET / (w1[2] - w1[0]))
+    w1 = T.line_bbox(T.layout_line(country, 1.0, role="country"))
+    C = min(T.CAP_MAX, T.WIDTH_TARGET / (w1[2] - w1[0])) * T.TILE_SCALE
     dcap = C / T.COUNTRY_RATIO
     ycap = C * T.CITY_RATIO
     if r == 10:                      # original UK: long country shrinks, date/city stay readable
-        dcap, ycap = 6.82, 7.22
-    cp = T.place_line(T.layout_line(country, C), T.MARGIN, 0.0)
-    dp = T.place_line(T.layout_line(dk, dcap), T.MARGIN, 0.71 * C + dcap / 2)
-    yp = T.place_line(T.layout_line(city, ycap), T.MARGIN, -(0.75 * C + ycap / 2))
+        dcap, ycap = 6.82 * T.TILE_SCALE, 7.22 * T.TILE_SCALE
+    cp = T.place_line(T.layout_line(country, C, role="country"), T.MARGIN, 0.0)
+    dp = T.place_line(T.layout_line(dk, dcap, role="date"), T.MARGIN, 0.71 * C + dcap / 2)
+    yp = T.place_line(T.layout_line(city, ycap, role="city"), T.MARGIN, -(0.75 * C + ycap / 2))
     tb = T.line_bbox(cp + dp + yp)
     txt_w, txt_h = tb[2] - tb[0], tb[3] - tb[1]
     fp = T.frame_poly()
