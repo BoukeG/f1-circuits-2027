@@ -1,6 +1,6 @@
 PY ?= python
 
-.PHONY: all fetch align build audit calendar verify flags poster clean
+.PHONY: all fetch align build audit calendar verify flags poster tiles year clean
 
 all: build calendar audit verify flags poster
 
@@ -28,6 +28,12 @@ flags:            ## download country flag SVGs
 poster:           ## render out/overview_2027.png
 	$(PY) scripts/render_official.py
 
+tiles:            ## build 24 country/city/date label tiles (personal-use glyphs)
+	$(PY) scripts/build_tiles.py
+
+year:             ## build the "2027" year plate
+	$(PY) scripts/build_year.py
+
 clean:            ## remove generated deliverables (keeps cached data/)
 	rm -f out/*.stl out/build_results.json out/calendar_2027.json out/overview_2027.png
-	rm -rf out/stats out/flags
+	rm -rf out/stats out/flags out/tiles2027

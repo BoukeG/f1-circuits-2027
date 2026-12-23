@@ -9,9 +9,11 @@ Pillow>=10.0
 requests>=2.31
 matplotlib>=3.8
 svgpathtools>=1.6
+mapbox_earcut>=1.0   # triangulation backend for trimesh.extrude_polygon (label tiles)
 
 # Optional — NOT required for the canonical track-ribbon pipeline:
 #   manifold3d  -> only for legacy terrain-mode boolean union (build_mesh.build)
 #   cairosvg    -> only to rasterize reference maps when verifying orientation
-# The structured vector ribbon needs no triangulation library; do not add
-# `triangle` (incompatible with Python 3.14) or `mapbox_earcut`.
+# The structured vector ribbon needs no triangulation library; the label tiles
+# (scripts/build_tiles.py / build_year.py) DO need mapbox_earcut for extrusion.
+# Do not add `triangle` (incompatible with Python 3.14).

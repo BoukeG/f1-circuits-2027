@@ -67,6 +67,28 @@ tiles while mountainous ones (Spa, Monaco, Red Bull Ring) show real elevation.
 | 23 | Qatar Grand Prix | Lusail International Circuit | 1:10472 | 126.6 × 95.0 | 0.70 |
 | 24 | Abu Dhabi Grand Prix | Yas Marina Circuit | 1:11983 | 150.0 × 64.3 | 0.58 |
 
+## Calendar label tiles + year plate
+
+For a printed season board (foam board + checkered border), the repo also ships
+the **country / city / date label tiles** and a **"2027" year plate** in
+[`out/tiles2027/`](out/tiles2027/), matching the typography of RaKa3D's F1
+Calendar 2024 board:
+
+![2027 label tiles + year plate](out/tiles2027/montage_2027.png)
+
+- 24 tiles, each as **three colour-separated STLs** (red country / white
+  date+city / black connector frame) plus a combined STL and a preview PNG.
+- F1 Display rounded letterforms (the real glyph outlines, reused verbatim),
+  5 mm letters + 1 mm black frame, left-aligned three-line layout, per-race
+  sizing and weekend date ranges from the calendar JSON.
+- "2027" year plate: red, slashed zero, cap 60 mm (~229 mm wide).
+- Regenerate with `make tiles` / `make year` (self-contained; see
+  [`out/tiles2027/README.md`](out/tiles2027/README.md) for printing/assembly).
+
+> The tile glyph outlines are derived from RaKa3D's **CC BY-NC** MakerWorld
+> model and are for **personal, non-commercial use only** — they are *not*
+> covered by the repo's MIT licence (the track ribbons are).
+
 ## Repository layout
 
 ```
@@ -81,10 +103,15 @@ scripts/
   build_calendar.py   # assemble out/calendar_2027.json
   fetch_flags.py      # download country flag SVGs
   render_official.py  # render the overview poster PNG
+  tile_text.py        # label-tile helpers (real glyph outlines + F1 Bold metrics)
+  build_tiles.py      # 24 country/city/date label tiles (personal-use glyphs)
+  build_year.py       # the "2027" year plate
 data/                 # cached inputs (centerline/DEM/profile .npz, reference SVGs,
-                      #   official_orientation.json) so builds run offline
+                      #   official_orientation.json) so builds run offline;
+                      #   glyphlib.json / frame.json / font_metrics.json for tiles
 out/                  # deliverables: 24 STLs, flags/, calendar JSON, poster PNG,
-                      #   stats/ (per-track metadata), build_results.json
+                      #   stats/ (per-track metadata), build_results.json,
+                      #   tiles2027/ (label tiles + year plate)
 ```
 
 ## Quick start — just print
@@ -177,11 +204,13 @@ Build a single circuit by slug: `python scripts/build_official.py spa suzuka`.
 - Official map orientation reference:
   [julesr0y/f1-circuits-svg](https://github.com/julesr0y/f1-circuits-svg).
 - Country flags: [flagcdn.com](https://flagcdn.com) (public domain).
-- Board-concept inspiration: [F1 Calendar – 2024 by RaKa3D on
+- Board concept + label typography: [F1 Calendar – 2024 by RaKa3D on
   MakerWorld](https://makerworld.com/en/models/110850-f1-calendar-2024#profileId-118490)
-  — a printed-tile F1 season calendar on foam board, with photo-paper flags and
-  checkered curb borders. The track ribbons in this repo are generated
-  independently from open geodata; no files from that model are reused.
+  (CC BY-NC) — a printed-tile F1 season calendar on foam board, with photo-paper
+  flags and checkered curb borders. The **track ribbons** are generated
+  independently from open geodata (no model files reused). The **label tiles /
+  year** in `out/tiles2027/` reuse glyph outlines extracted from that model and
+  are therefore **personal, non-commercial use only** (CC BY-NC), not MIT.
 
 This project is not affiliated with or endorsed by Formula 1 or the FIA. Circuit
 names and layouts belong to their respective owners; the models here are
@@ -189,8 +218,11 @@ fan-made geometric representations for personal 3D printing.
 
 ## License
 
-[MIT](LICENSE) © 2026 Bouke Groenescheij. The generated STLs and data are released
-under the same license; please respect the upstream data licenses above.
+[MIT](LICENSE) © 2026 Bouke Groenescheij. The generated track STLs and data are
+released under the same license; please respect the upstream data licenses above.
+**Exception:** the label-tile / year glyph assets in `out/tiles2027/` and
+`data/glyphlib.json` / `data/frame.json` derive from RaKa3D's CC BY-NC model and
+are for personal, non-commercial use only (not MIT).
 
 ---
 
