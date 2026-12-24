@@ -38,6 +38,7 @@ WIN_W = 80.0         # tile must fit this window (mm)
 WIN_H = 35.0
 BAND_W_FRAC = 0.18   # black ladder bar width as fraction of country cap
 BAND_MIN = 1.2       # min bar width (mm) so small tiles stay sturdy
+BAND_INSET = 2.0     # inset vertical posts this far from the text edge (mm)
 
 # 2027 display names (match the original board's naming conventions)
 DISP = {1: ("BAHRAIN", "SAKHIR"), 2: ("SAUDI ARABIA", "JEDDAH"), 3: ("AUSTRALIA", "MELBOURNE"),
@@ -75,24 +76,33 @@ def frame_poly():
 
 
 def make_band(cp, dp, yp, C):
-    """Thin black ladder linking the three text lines, like the original 3MF.
+    """Thin black stepped ladder linking the three text lines, like the original.
 
-    One horizontal rail through the mid-height of each line (spanning the full
-    tile width so it passes behind EVERY letter), plus left/centre/right vertical
-    posts tying the rails into one connected grid. Returns a LIST of simple
-    rectangles (rails + posts); extruding each separately keeps every body
-    watertight (a single holey-union polygon extrudes non-manifold). The bars
-    overlap, so they print as one connected band at z = LETTER_H-FRAME_H..LETTER_H.
+    Matches the original 3MF connector: each line's rail stops at THAT line's own
+    width (no grid where there is no text), the right side steps in where a line
+    is shorter, and the full-height left post is inset BAND_INSET from the left
+    edge so the first letters overhang it while it still touches them. Returns a
+    LIST of simple rectangles (each extrudes watertight); the bars overlap so they
+    print as one connected band at z = LETTER_H-FRAME_H..LETTER_H.
     """
     xmin, ymin, xmax, ymax = line_bbox(cp + dp + yp)
     bw = max(BAND_MIN, BAND_W_FRAC * C)
+    lines = (dp, cp, yp)                       # date (top), country, city (bottom)
+    bb = [line_bbox(L) for L in lines]
+    cy = [(b[1] + b[3]) / 2 for b in bb]
     rects = []
-    for line in (dp, cp, yp):
-        b = line_bbox(line)
-        cy = (b[1] + b[3]) / 2
-        rects.append(box(xmin, cy - bw / 2, xmax, cy + bw / 2))
-    for px in (xmin, (xmin + xmax) / 2 - bw / 2, xmax - bw):
-        rects.append(box(px, ymin, px + bw, ymax))
+    # one rail per line, spanning only that line's own width
+    for b, c in zip(bb, cy):
+        rects.append(box(b[0], c - bw / 2, b[2], c + bw / 2))
+    # full-height left post, inset from the left edge, touching the first letters
+    rects.append(box(xmin + BAND_INSET, ymin, xmin + BAND_INSET + bw, ymax))
+    # stepped right posts: tie each pair of adjacent rails at the narrower line's
+    # right edge (inset), so the right side follows the text and never overhangs it.
+    # Extend bw/2 past each rail centre so posts OVERLAP the rails (and each other)
+    # rather than meeting face-to-face, which would extrude non-manifold.
+    for i in range(2):
+        px = min(bb[i][2], bb[i + 1][2]) - BAND_INSET - bw
+        rects.append(box(px, cy[i + 1] - bw / 2, px + bw, cy[i] + bw / 2))
     return rects
 
 
