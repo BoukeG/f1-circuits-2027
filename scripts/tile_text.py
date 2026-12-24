@@ -78,27 +78,49 @@ def frame_poly():
 
 
 def make_band(cp, dp, yp, C):
-    """Thin black ladder linking the three text lines: one left and one right
-    vertical post, both inset BAND_INSET from the text edges so they still touch
-    the first/last letters, joined by one horizontal rail per text line.
+    """Thin black stepped ladder linking the three text lines, like the original.
 
-    Every rail runs FLUSH between the two posts -- it starts at the left post and
-    ends at the right post, neither overhanging nor crossing them. Returns a LIST
-    of simple rectangles (each extrudes watertight); the bars overlap so they print
-    as one connected band at z = LETTER_H-FRAME_H..LETTER_H.
+    Each line's horizontal rail stops HALFWAY through that line's LAST letter (not
+    the full line width); at that point a vertical post runs up/down to the next
+    rail. The posts span ONLY between the rails they tie -- they do not extend above
+    the top rail or below the bottom rail (no grid where there is no text). The left
+    post is inset BAND_INSET from the left edge so it still touches the first letters
+    (the date "1" via its stem/base). Returns a LIST of simple rectangles (each
+    extrudes watertight); the bars overlap so they print as one connected band at
+    z = LETTER_H-FRAME_H..LETTER_H.
     """
     xmin, ymin, xmax, ymax = line_bbox(cp + dp + yp)
     bw = max(BAND_MIN, BAND_W_FRAC * C)
-    cy = [(line_bbox(L)[1] + line_bbox(L)[3]) / 2 for L in (dp, cp, yp)]
-    lx = xmin + BAND_INSET                 # left post left edge
-    rx = xmax - BAND_INSET                 # right post right edge
-    rects = [
-        box(lx, ymin, lx + bw, ymax),          # full-height left post (inset)
-        box(rx - bw, ymin, rx, ymax),          # full-height right post (inset)
-    ]
-    for c in cy:                           # rails flush between the two posts
-        rects.append(box(lx, c - bw / 2, rx, c + bw / 2))
-    return rects
+    lines = (dp, cp, yp)                       # date (top), country, city (bottom)
+    bb = [line_bbox(L) for L in lines]
+    cy = [(b[1] + b[3]) / 2 for b in bb]
+    hx = [(L[-1].bounds[0] + L[-1].bounds[2]) / 2 for L in lines]  # halfway last letter
+    lx = xmin + BAND_INSET
+    ov = bw / 2   # overlap posts past the rail edges so no faces coincide between
+                  # separate solids (coincident faces go non-manifold on STL merge)
+    # left post: top rail .. bottom rail only (no extension above/below the letters)
+    parts = [box(lx, cy[0] - bw / 2 - ov, lx + bw, cy[2] + bw / 2 + ov)]
+    for i, c in enumerate(cy):
+        # rail stops halfway through this line's last letter
+        rail = box(lx, c - bw / 2, hx[i], c + bw / 2)
+        # vertical post at the rail end (RIGHT edge at the halfway point so the black
+        # stops exactly halfway through the last letter). It runs up/down ONLY toward
+        # an adjacent rail that actually reaches this x (i.e. is at least as wide) --
+        # so a post never hangs in empty space beside a shorter line. The wider rail
+        # simply ends behind its own last letter (no hanging post).
+        top = c - bw / 2
+        bot = c + bw / 2
+        if i > 0 and hx[i - 1] >= hx[i]:
+            top = cy[i - 1] - bw / 2 - ov
+        if i < 2 and hx[i + 1] >= hx[i]:
+            bot = cy[i + 1] + bw / 2 + ov
+        post = box(hx[i] - bw, top, hx[i], bot)
+        # union rail+post into ONE T-shaped solid (no enclosed hole). Separate boxes
+        # whose faces coincide go non-manifold once the STL merges vertices; a single
+        # unioned polygon extrudes watertight. The left post overlaps each rail's left
+        # end mid-section (rail continues past it), which stays watertight.
+        parts.append(unary_union([rail, post]))
+    return parts
 
 
 def layout_line(text, cap, role="country"):

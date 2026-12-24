@@ -22,12 +22,15 @@ to fit the width: **R06 USA** (cross-month date `30 APR-02 MAY`, ×0.86) and
 ## Construction (like the original)
 - Letters **5 mm** thick (Z 0–5). Black band **1 mm** thick at the letter backs
   (Z 4–5), so it bridges every letter without showing on the front face.
-- The band is a **thin flush ladder**: one full-height **left post** and one
-  full-height **right post**, both **inset 1 mm** from the text edges so they still
-  touch the first/last letters (the date "1" grabs the left post via its base bar),
-  joined by one horizontal rail per line. Every rail runs **flush between the two
-  posts** — it neither overhangs nor crosses them. All 530 letters across the 24
-  tiles are touched by the band (verified).
+- The band is a **thin stepped ladder that stops where the text stops**: one
+  horizontal rail per line that ends **halfway through that line's last letter**
+  (the right half of the last letter overhangs), plus a full-height **left post
+  inset 1 mm** from the left edge (it still touches the first letters — the date "1"
+  grabs it via its stem/base). At a line's end a short vertical post runs up/down
+  **only toward an adjacent rail that reaches that x**, so posts tie the rails together
+  without hanging in empty space beside a shorter line; a wider rail simply ends
+  behind its own last letter. The posts span rail-to-rail, not the full letter height.
+  All 530 letters across the 24 tiles are touched by the band (verified).
 - Colours: **red `#F72323`** country, **white `#FFFFFF`** date+city, **black `#000000`** band.
 
 ## Printing
