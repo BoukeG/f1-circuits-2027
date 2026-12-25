@@ -17,11 +17,12 @@ to fit the width: **R06 USA** (cross-month date `30 APR-02 MAY`, ×0.86) and
 - `band_check.png` — the black ladder shown solid on gray, behind the letters
 - `results.json` — per-tile cap height and footprint
 
-96 STLs total (24 × 4). All watertight, flat bottom at Z=0 (band at Z=4–5).
+96 STLs total (24 × 4). All watertight, flat bottom at Z=0 (band at Z=0–1, the back).
 
 ## Construction (like the original)
-- Letters **5 mm** thick (Z 0–5). Black band **1 mm** thick at the letter backs
-  (Z 4–5), so it bridges every letter without showing on the front face.
+- Letters **5 mm** thick (Z 0–5). Black band **1 mm** thick at the **back**
+  (Z 0–1), behind the letters, so it bridges every letter without showing on the
+  front face (the letter tops at Z=5). It is NOT a cap on top of the letters.
 - The band is a **thin stepped ladder that stops where the text stops**: one
   horizontal rail per line that ends **halfway through that line's last letter**
   (the right half of the last letter overhangs), plus a full-height **left post
