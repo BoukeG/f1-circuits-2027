@@ -18,7 +18,9 @@ OUT = T.ROOT / "out" / "tiles2027"
 OUT.mkdir(parents=True, exist_ok=True)
 CAP = 60.0
 TH = 5.0
-THICKEN = 0.055 * CAP   # dilate light date digits toward country bold weight
+THICKEN = 0.07 * CAP    # dilate light date digits to the original year's BLACK weight
+                        # (orig "2024" stroke ~1/4 cap, bars heavier; 0.07 -> bars 0.258,
+                        #  zero ring 0.281 cap, counter still open. 0.055 ran light at 0.230)
 
 
 def deitalic(poly):
