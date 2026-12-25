@@ -37,10 +37,11 @@ F1 season calendar board, matching the typography of RaKa3D's
   letter bottoms. Whole tile ≈ 79 × 27 mm (varies per race, as in the original).
 - Date format: same-month weekend `DD-DD MON`, cross-month `DD MON-DD MON`
   (FP1 day → race day, from `out/calendar_2027.json`).
-- Year: cap **60 mm**, "2027" ≈ 246 mm wide, red, slashed zero, separate upright
-  bold digits (no backing bar, like the original "2024"). The source 3MF only
-  carries light-italic date digits, so the year digits are de-italicized and
-  thickened to country bold weight.
+- Year: cap **60 mm**, "2027" ≈ 240 mm wide, red, slashed zero, separate upright
+  digits (no backing bar, like the original "2024"). Rendered from the **real
+  Formula1 Display Black** font (the original year weight): flat-top angular "2",
+  slashed zero, ultra-heavy strokes, angular "7". The font is proprietary
+  (Marc Rouault / W+K), not bundled — supply it locally (see Regenerate).
 
 ## Printing & assembly (Bambu X1 Carbon, AMS, 0.4 nozzle)
 
@@ -64,12 +65,15 @@ The year prints as four separate digits (or the combined STL); arrange them with
 
 ## Regenerate
 
-Self-contained — no proprietary font binary and no source 3MF needed (the glyph
-outlines and F1 Bold metrics are committed as JSON in `data/`):
+The **tiles** are self-contained — glyph outlines + F1 Bold metrics are committed
+as JSON in `data/` (no font binary or source 3MF needed). The **year** needs the
+proprietary *Formula1 Display Black* font supplied locally (not bundled): set
+`F1_YEAR_FONT` or place it at
+`/root/projects/f1-circuits/fonts/Formula1-Display-Black.otf`.
 
 ```bash
-python scripts/build_tiles.py   # 24 tiles -> out/tiles2027/
-python scripts/build_year.py    # year plate
+python scripts/build_tiles.py   # 24 date tiles -> out/dates/
+python scripts/build_year.py    # year plate -> out/tiles2027/ (needs the font)
 ```
 
-Requires `trimesh`, `shapely`, `numpy`, `matplotlib` (see `requirements.txt`).
+Requires `trimesh`, `shapely`, `numpy`, `matplotlib`, `fonttools` (see `requirements.txt`).

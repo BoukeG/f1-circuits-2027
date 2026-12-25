@@ -8,6 +8,7 @@ pyproj>=3.6
 Pillow>=10.0
 requests>=2.31
 matplotlib>=3.8
+fonttools>=4.0      # year plate: real Formula1 Display Black glyph outlines (build_year.py)
 svgpathtools>=1.6
 mapbox_earcut>=1.0   # triangulation backend for trimesh.extrude_polygon (label tiles)
 
