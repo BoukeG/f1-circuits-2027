@@ -54,7 +54,12 @@ def build_tile(ev):
     cp, dp, yp, band, C, slug, dk, tb = tile_polys(ev)
     red = T.extrude(cp, 0, T.LETTER_H)
     white = T.extrude(dp + yp, 0, T.LETTER_H)
-    black = T.extrude(band, T.LETTER_H - T.FRAME_H, T.LETTER_H)
+    # fuse the band's overlapping bars into ONE watertight body (the ladder cells are
+    # enclosed holes; extruding the holey 2D union directly is non-manifold, but a 3D
+    # boolean union of the separate bar solids handles the holes -> 1 body, like the
+    # original frame). Guarantees the black backing is fully connected, no gaps.
+    black = trimesh.boolean.union(
+        [T.extrude([p], T.LETTER_H - T.FRAME_H, T.LETTER_H) for p in band])
     red.export(OUT / f"{slug}_red.stl")
     white.export(OUT / f"{slug}_white.stl")
     black.export(OUT / f"{slug}_black.stl")
