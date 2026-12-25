@@ -30,8 +30,9 @@ to fit the width: **R06 USA** (cross-month date `30 APR-02 MAY`, ×0.86) and
   **only toward an adjacent rail that reaches that x**, so posts tie the rails together
   without hanging in empty space beside a shorter line; a wider rail simply ends
   behind its own last letter. The posts span rail-to-rail, not the full letter height.
-  The left post ties all three rails and the bars are **fused into a single connected
-  body** (3D boolean union), so the black backing is one piece with no gaps. All 530
+  The left post ties all three rails and the bars sit **flush** (touching edge-to-edge,
+  no overlap) and are **fused into a single connected body** (3D boolean union), so the
+  black backing is one clean piece with no gaps and no double-thick corners. All 530
   letters across the 24 tiles are touched by the band (verified).
 - Colours: **red `#F72323`** country, **white `#FFFFFF`** date+city, **black `#000000`** band.
 

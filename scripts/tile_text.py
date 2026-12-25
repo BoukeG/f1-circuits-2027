@@ -96,25 +96,25 @@ def make_band(cp, dp, yp, C):
     cy = [(b[1] + b[3]) / 2 for b in bb]
     hx = [(L[-1].bounds[0] + L[-1].bounds[2]) / 2 for L in lines]  # halfway last letter
     lx = xmin + BAND_INSET
-    ov = bw / 2   # overlap PAST rail edges so faces of separate solids never coincide
-                  # (coincident faces go non-manifold on STL vertex merge) and no gap
-    # left post spans the outer rails' FAR edges (date=top=max y, city=bottom=min y),
-    # overlapping every rail so the whole band is ONE connected piece.
-    parts = [box(lx, cy[2] - bw / 2 - ov, lx + bw, cy[0] + bw / 2 + ov)]
+    # FLUSH ladder: the bars just TOUCH (no overlap) and build_tiles fuses them into ONE
+    # solid with a 3D boolean union (which resolves the touching faces). The left post
+    # ties all three rails; each rail butts the left post and stops halfway through its
+    # line's last letter; a post at a rail end reaches just to the adjacent rail that
+    # covers this x (no hanging post, no overlap past it).
+    parts = [box(lx, cy[2] - bw / 2, lx + bw, cy[0] + bw / 2)]   # left post, flush with outer rails
     for i, c in enumerate(cy):
-        # rail stops halfway through this line's last letter
-        rail = box(lx, c - bw / 2, hx[i], c + bw / 2)
+        # rail butts the left post's right edge, stops halfway through this line's last letter
+        rail = box(lx + bw, c - bw / 2, hx[i], c + bw / 2)
         # vertical post at the rail end (RIGHT edge at hx so the black stops exactly
         # halfway through the last letter). Runs up/down ONLY toward an adjacent rail
-        # that reaches this x (hx >= this hx); extend ov PAST that rail's far edge so it
-        # overlaps it (no gap). A wider rail just ends behind its own last letter.
+        # that reaches this x (hx >= this hx), just to that rail's near edge (flush).
         y0, y1 = c - bw / 2, c + bw / 2
         if i > 0 and hx[i - 1] >= hx[i]:      # line above (higher y) reaches here
-            y1 = cy[i - 1] + bw / 2 + ov
+            y1 = cy[i - 1] - bw / 2
         if i < 2 and hx[i + 1] >= hx[i]:      # line below (lower y) reaches here
-            y0 = cy[i + 1] - bw / 2 - ov
+            y0 = cy[i + 1] + bw / 2
         post = box(hx[i] - bw, y0, hx[i], y1)
-        # union rail+post into ONE solid (no enclosed hole) -> watertight extrusion.
+        # union rail+post into ONE T-solid (no enclosed hole) -> watertight extrusion.
         parts.append(unary_union([rail, post]))
     return parts
 
