@@ -70,27 +70,23 @@ tiles while mountainous ones (Spa, Monaco, Red Bull Ring) show real elevation.
 ## Calendar label tiles + year plate
 
 For a printed season board (foam board + checkered border), the repo also ships
-the **country / city / date label tiles** and a **"2027" year plate** in
-[`out/tiles2027/`](out/tiles2027/), matching the typography of RaKa3D's F1
-Calendar 2024 board:
+the **country / city / date label tiles** and a **"2027" year plate**, matching the
+typography of RaKa3D's F1 Calendar 2024 board:
 
-![2027 label tiles + year plate](out/tiles2027/montage_2027.png)
+![2027 label tiles](out/dates/montage_dates.png)
 
-- 24 tiles, each as **three colour-separated STLs** (red country / white
-  date+city / black connector frame) plus a combined STL and a preview PNG.
-- F1 Display rounded letterforms (the real glyph outlines, reused verbatim),
-  5 mm letters + 1 mm black frame, left-aligned three-line layout, per-race
-  sizing and weekend date ranges from the calendar JSON.
-- "2027" year plate: red, slashed zero, cap 60 mm (~229 mm wide).
-- Regenerate with `make tiles` / `make year` (self-contained; see
-  [`out/tiles2027/README.md`](out/tiles2027/README.md) for printing/assembly).
-
-**Final print-ready date tiles** are in [`out/dates/`](out/dates/): the same 24
-tiles, each **fitted to an 80 × 35 mm window** and linked by a **thin black ladder
-band** (a rail through every text line + vertical posts, generated per tile like the
-original connector). Per-colour STLs (red/white/black) + a combined STL per tile,
-all watertight. See [`out/dates/README.md`](out/dates/README.md) and
-`out/dates/band_check.png`.
+- **Label tiles** — the canonical set is [`out/dates/`](out/dates/): 24 tiles, each
+  **fitted to an 80 × 35 mm window**, three colour-separated STLs (red country /
+  white date+city / black ladder band at the back) plus a combined STL + preview.
+  F1 Display rounded letterforms (real glyph outlines reused verbatim), 5 mm
+  letters + 1 mm black band, left-aligned three-line layout, per-race sizing and
+  weekend date ranges from the calendar JSON. All watertight. See
+  [`out/dates/README.md`](out/dates/README.md) and `out/dates/band_check.png`.
+- **"2027" year plate** — [`out/tiles2027/`](out/tiles2027/): red, slashed zero,
+  cap 60 mm (~240 mm wide), rendered from the real Formula1 Display Black font.
+  See [`out/tiles2027/README.md`](out/tiles2027/README.md).
+- Regenerate with `make tiles` (→ `out/dates/`) / `make year` (→ `out/tiles2027/`,
+  needs the proprietary font supplied locally).
 
 > The tile glyph outlines are derived from RaKa3D's **CC BY-NC** MakerWorld
 > model and are for **personal, non-commercial use only** — they are *not*
@@ -119,7 +115,7 @@ data/                 # cached inputs (centerline/DEM/profile .npz, reference SV
                       #   font_metrics.json for tiles
 out/                  # deliverables: 24 STLs, flags/, calendar JSON, poster PNG,
                       #   stats/ (per-track metadata), build_results.json,
-                      #   tiles2027/ (label tiles + year plate)
+                      #   dates/ (label tiles), tiles2027/ (year plate)
 ```
 
 ## Quick start — just print
@@ -216,9 +212,10 @@ Build a single circuit by slug: `python scripts/build_official.py spa suzuka`.
   MakerWorld](https://makerworld.com/en/models/110850-f1-calendar-2024#profileId-118490)
   (CC BY-NC) — a printed-tile F1 season calendar on foam board, with photo-paper
   flags and checkered curb borders. The **track ribbons** are generated
-  independently from open geodata (no model files reused). The **label tiles /
-  year** in `out/tiles2027/` reuse glyph outlines extracted from that model and
-  are therefore **personal, non-commercial use only** (CC BY-NC), not MIT.
+  independently from open geodata (no model files reused). The **label tiles**
+  (`out/dates/`) reuse glyph outlines extracted from that model and are therefore
+  **personal, non-commercial use only** (CC BY-NC), not MIT. The **year plate**
+  (`out/tiles2027/`) uses the proprietary Formula1 Display Black font (not bundled).
 
 This project is not affiliated with or endorsed by Formula 1 or the FIA. Circuit
 names and layouts belong to their respective owners; the models here are
@@ -228,9 +225,10 @@ fan-made geometric representations for personal 3D printing.
 
 [MIT](LICENSE) © 2026 Bouke Groenescheij. The generated track STLs and data are
 released under the same license; please respect the upstream data licenses above.
-**Exception:** the label-tile / year glyph assets in `out/tiles2027/` and
+**Exception:** the label-tile glyph assets in `out/dates/` and
 `data/glyphlib.json` / `data/frame.json` derive from RaKa3D's CC BY-NC model and
-are for personal, non-commercial use only (not MIT).
+are for personal, non-commercial use only (not MIT). The year plate
+(`out/tiles2027/`) uses a proprietary font (not bundled), also personal-use only.
 
 ---
 
