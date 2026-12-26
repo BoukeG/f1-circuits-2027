@@ -40,10 +40,12 @@ typography of RaKa3D's
   every digit and tying them into **one** solid; the digits rise 3 mm above it so
   they "float" on the base. (The original bar was slanted −11.47° about this same
   centre; here it is horizontal.) Base bbox ≈ 190 × 24 mm.
-- **Glue recess:** a **0.2 mm** pocket is cut into the base top in the exact shape
-  of the digits (where they overlap the bar). The digits are printed separately
-  (flat bottom, 3.2 mm) and **glued into the recess**, seating 0.2 mm into the base;
-  assembled height ≈ **5.0 mm**. `year_2027_combined.stl` shows the seated assembly.
+- **Glue recess:** a **0.2 mm-deep** pocket is cut into the base top in the digit
+  shape (where they overlap the bar), made **0.1 mm wider** than the digit all
+  round so the printed letters drop in with glue room — not a snug fit. The digits
+  are printed separately (flat bottom, 3.2 mm) and **glued into the recess**,
+  seating 0.2 mm into the base; assembled height ≈ **5.0 mm**.
+  `year_2027_combined.stl` shows the seated assembly.
 
 ## Printing (Bambu X1 Carbon, AMS, 0.4 nozzle)
 

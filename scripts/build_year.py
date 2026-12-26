@@ -41,7 +41,8 @@ SPACING = 0.10 * CAP   # gap between digits
 BASE_ANGLE = 0.0       # deg, horizontal (level bar behind the digits)
 BASE_W = 24.0          # mm, bar thickness (original bar thickness)
 BASE_TH = 2.0          # mm, base thickness in Z (original base was 2 mm)
-RECESS = 0.2           # mm, pocket cut into the base top; digits glue into it
+RECESS = 0.2           # mm, pocket DEPTH cut into the base top; digits glue into it
+CLEARANCE = 0.1        # mm, pocket made this much WIDER than the digit (glue room, not snug)
 FONT_PATH = os.environ.get(
     "F1_YEAR_FONT", "/root/projects/f1-circuits/fonts/Formula1-Display-Black.otf")
 
@@ -159,8 +160,9 @@ def main():
         T.extrude([placed[idx]], 0, TH).export(OUT / f"year_2027_digit_{ch}.stl")
     red = T.extrude(placed, 0, TH)                 # digits, flat bottom for printing
     bar = T.extrude([base], 0, BASE_TH)            # full 2 mm bar
-    # 0.2 mm recess cut into the base top in the digit shape -> digits glue into it
+    # 0.2 mm-deep recess in the base top, 0.1 mm WIDER than the digit (glue room)
     pocket_fp = unary_union([p.intersection(base) for p in placed])
+    pocket_fp = pocket_fp.buffer(CLEARANCE).intersection(base)
     pocket = T.extrude([pocket_fp], BASE_TH - RECESS, BASE_TH)
     blk = trimesh.boolean.difference([bar, pocket])
     red.export(OUT / "year_2027_red.stl")
