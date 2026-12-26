@@ -20,7 +20,7 @@ typography of RaKa3D's
 ## What's here
 
 - `year_2027_digit_{2,0,7}.stl` — the three unique year digits (the `0` is slashed)
-- `year_2027_red.stl` — the four level red digits (5 mm thick)
+- `year_2027_red.stl` — the four level red digits (3.2 mm thick)
 - `year_2027_black_base.stl` — the diagonal black base bar (2 mm thick)
 - `year_2027_combined.stl` — digits + base fused into **one** watertight solid
 - `year_2027_preview.png` — front view (red digits on the black diagonal base)
@@ -30,20 +30,20 @@ typography of RaKa3D's
 - Rendered from the **real Formula1 Display Black** font (the original year
   weight): flat-top angular "2", slashed zero, ultra-heavy strokes, angular "7" —
   vision-matched against the original board "2024".
-- Cap-height **60 mm**, "2027" ≈ **240 mm** wide, **5 mm** thick, red `#F72323`,
+- Cap-height **60 mm**, "2027" ≈ **240 mm** wide, **3.2 mm** thick, red `#F72323`,
   flat bottom at z=0, watertight. The zero's slash is native to the Black font
   (fused to the ring).
 - **Horizontal black base** (adapted from the original "2024" base STL): a straight
   level bar **24 mm** thick, **2 mm** thick in Z, sitting at the **back** (z 0–2)
   behind the level digits, centred on the digit band. It runs from **halfway through
   the first digit to halfway through the last** (like the original), overlapping
-  every digit and tying them into **one** solid; the digits rise 4.8 mm above it so
+  every digit and tying them into **one** solid; the digits rise 3 mm above it so
   they "float" on the base. (The original bar was slanted −11.47° about this same
   centre; here it is horizontal.) Base bbox ≈ 190 × 24 mm.
 - **Glue recess:** a **0.2 mm** pocket is cut into the base top in the exact shape
   of the digits (where they overlap the bar). The digits are printed separately
-  (flat bottom, 5 mm) and **glued into the recess**, seating 0.2 mm into the base;
-  assembled height ≈ **6.8 mm**. `year_2027_combined.stl` shows the seated assembly.
+  (flat bottom, 3.2 mm) and **glued into the recess**, seating 0.2 mm into the base;
+  assembled height ≈ **5.0 mm**. `year_2027_combined.stl` shows the seated assembly.
 
 ## Printing (Bambu X1 Carbon, AMS, 0.4 nozzle)
 

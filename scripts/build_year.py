@@ -31,13 +31,13 @@ import tile_text as T
 OUT = T.ROOT / "out" / "tiles2027"
 OUT.mkdir(parents=True, exist_ok=True)
 CAP = 60.0
-TH = 5.0
+TH = 3.2               # mm, digit thickness (original digits are 3.2 mm high)
 SPACING = 0.10 * CAP   # gap between digits
 # Black base bar behind the LEVEL digits, tying them into one solid. The original
 # "2024" bar was slanted -11.47deg, but its average height is the digit vertical
 # centre -- so the horizontal version is a straight level bar centred on the digit
 # band. Same 24 mm thickness as the original; length spans the 2027 width. Sits at
-# the BACK (z 0..2); the 5 mm digits rise 3 mm above it so they "float" on it.
+# the BACK (z 0..2); the 3.2 mm digits rise 3 mm above it so they "float" on it.
 BASE_ANGLE = 0.0       # deg, horizontal (level bar behind the digits)
 BASE_W = 24.0          # mm, bar thickness (original bar thickness)
 BASE_TH = 2.0          # mm, base thickness in Z (original base was 2 mm)
@@ -165,7 +165,7 @@ def main():
     blk = trimesh.boolean.difference([bar, pocket])
     red.export(OUT / "year_2027_red.stl")
     blk.export(OUT / "year_2027_black_base.stl")
-    # assembled: digits seated 0.2 mm into the recess (glued), tops at 6.8 mm
+    # assembled: digits seated 0.2 mm into the recess (glued), tops at 5.0 mm
     seated = red.copy()
     seated.apply_translation([0, 0, BASE_TH - RECESS])
     comb = trimesh.boolean.union([blk, seated])
