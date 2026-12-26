@@ -37,17 +37,22 @@ typography of RaKa3D's
   level bar **24 mm** thick, **2 mm** thick in Z, sitting at the **back** (z 0–2)
   behind the level digits, centred on the digit band. It runs from **halfway through
   the first digit to halfway through the last** (like the original), overlapping
-  every digit and tying them into **one** solid; the digits rise 3 mm above it so
+  every digit and tying them into **one** solid; the digits rise 4.8 mm above it so
   they "float" on the base. (The original bar was slanted −11.47° about this same
   centre; here it is horizontal.) Base bbox ≈ 190 × 24 mm.
+- **Glue recess:** a **0.2 mm** pocket is cut into the base top in the exact shape
+  of the digits (where they overlap the bar). The digits are printed separately
+  (flat bottom, 5 mm) and **glued into the recess**, seating 0.2 mm into the base;
+  assembled height ≈ **6.8 mm**. `year_2027_combined.stl` shows the seated assembly.
 
 ## Printing (Bambu X1 Carbon, AMS, 0.4 nozzle)
 
-Print the red digits + black base together (AMS): load `year_2027_red.stl` and
-`year_2027_black_base.stl` as parts of one object, paint red/black, facedown on
-textured PEI. Or print `year_2027_combined.stl` as a single solid. The base ties
-the digits together, so no separate spacing jig is needed. 0.08–0.12 mm layers,
-55 °C bed, no supports, brim. Sit it to the right of the F1 logo.
+Print the two parts separately and glue: `year_2027_black_base.stl` in black
+(recess face up) and `year_2027_red.stl` in red, both facedown on textured PEI,
+0.08–0.12 mm layers, 55 °C bed, no supports, brim. Then glue the digits into the
+0.2 mm recess in the base — the pocket locates them at the right spacing, so no
+jig is needed. (`year_2027_combined.stl` is the seated assembly for reference /
+single-color printing.) Sit it to the right of the F1 logo.
 
 ## Regenerate
 

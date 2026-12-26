@@ -41,6 +41,7 @@ SPACING = 0.10 * CAP   # gap between digits
 BASE_ANGLE = 0.0       # deg, horizontal (level bar behind the digits)
 BASE_W = 24.0          # mm, bar thickness (original bar thickness)
 BASE_TH = 2.0          # mm, base thickness in Z (original base was 2 mm)
+RECESS = 0.2           # mm, pocket cut into the base top; digits glue into it
 FONT_PATH = os.environ.get(
     "F1_YEAR_FONT", "/root/projects/f1-circuits/fonts/Formula1-Display-Black.otf")
 
@@ -156,11 +157,18 @@ def main():
     base = make_base(placed)
     for idx, ch in [(0, "2"), (1, "0"), (3, "7")]:
         T.extrude([placed[idx]], 0, TH).export(OUT / f"year_2027_digit_{ch}.stl")
-    red = T.extrude(placed, 0, TH)
-    blk = T.extrude([base], 0, BASE_TH)
+    red = T.extrude(placed, 0, TH)                 # digits, flat bottom for printing
+    bar = T.extrude([base], 0, BASE_TH)            # full 2 mm bar
+    # 0.2 mm recess cut into the base top in the digit shape -> digits glue into it
+    pocket_fp = unary_union([p.intersection(base) for p in placed])
+    pocket = T.extrude([pocket_fp], BASE_TH - RECESS, BASE_TH)
+    blk = trimesh.boolean.difference([bar, pocket])
     red.export(OUT / "year_2027_red.stl")
     blk.export(OUT / "year_2027_black_base.stl")
-    comb = trimesh.boolean.union([red, blk])
+    # assembled: digits seated 0.2 mm into the recess (glued), tops at 6.8 mm
+    seated = red.copy()
+    seated.apply_translation([0, 0, BASE_TH - RECESS])
+    comb = trimesh.boolean.union([blk, seated])
     comb.export(OUT / "year_2027_combined.stl")
     b = T.line_bbox(placed)
     bb = base.bounds
