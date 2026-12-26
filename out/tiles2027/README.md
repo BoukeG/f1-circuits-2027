@@ -20,8 +20,10 @@ typography of RaKa3D's
 ## What's here
 
 - `year_2027_digit_{2,0,7}.stl` — the three unique year digits (the `0` is slashed)
-- `year_2027_combined.stl` — the full "2027" (four upright digits, original spacing)
-- `year_2027_preview.png` — front view
+- `year_2027_red.stl` — the four level red digits (5 mm thick)
+- `year_2027_black_base.stl` — the diagonal black base bar (2 mm thick)
+- `year_2027_combined.stl` — digits + base fused into **one** watertight solid
+- `year_2027_preview.png` — front view (red digits on the black diagonal base)
 
 ## Design
 
@@ -29,14 +31,22 @@ typography of RaKa3D's
   weight): flat-top angular "2", slashed zero, ultra-heavy strokes, angular "7" —
   vision-matched against the original board "2024".
 - Cap-height **60 mm**, "2027" ≈ **240 mm** wide, **5 mm** thick, red `#F72323`,
-  flat bottom at z=0, watertight, four separate digits (no backing bar, like the
-  original). The zero's slash is native to the Black font (fused to the ring).
+  flat bottom at z=0, watertight. The zero's slash is native to the Black font
+  (fused to the ring).
+- **Diagonal black base** (adapted from the original "2024" base STL): a straight
+  bar **24 mm** thick slanted **−11.47°** (descending left→right), **2 mm** thick in
+  Z, sitting at the **back** (z 0–2) behind the level digits. It slashes from the
+  upper-left of the first "2" to the lower-right of the "7", overlapping every
+  digit and tying them into **one** solid; the digits rise 3 mm above it so they
+  "float" on the base, like the original. Base bbox ≈ 245 × 72 mm.
 
 ## Printing (Bambu X1 Carbon, AMS, 0.4 nozzle)
 
-Print the four separate digits (or the combined STL) in red. Arrange them with
-~14 mm gaps (≈ 0.23 × cap) to the right of the F1 logo. Facedown on textured PEI,
-0.08–0.12 mm layers, 55 °C bed, no supports, brim.
+Print the red digits + black base together (AMS): load `year_2027_red.stl` and
+`year_2027_black_base.stl` as parts of one object, paint red/black, facedown on
+textured PEI. Or print `year_2027_combined.stl` as a single solid. The base ties
+the digits together, so no separate spacing jig is needed. 0.08–0.12 mm layers,
+55 °C bed, no supports, brim. Sit it to the right of the F1 logo.
 
 ## Regenerate
 

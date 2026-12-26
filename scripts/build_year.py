@@ -19,6 +19,8 @@ STLs/preview are committed (personal print).
 Usage: python scripts/build_year.py
 """
 import os
+import math
+import trimesh
 from shapely.geometry import Polygon
 from shapely.ops import unary_union
 from shapely import affinity
@@ -31,6 +33,13 @@ OUT.mkdir(parents=True, exist_ok=True)
 CAP = 60.0
 TH = 5.0
 SPACING = 0.10 * CAP   # gap between digits
+# Diagonal black base bar (the original "2024" base): a straight bar slanted
+# -11.47 deg behind the LEVEL digits, tying them into one solid. Same 24 mm bar
+# thickness + angle as the original; length stretched to span the 2027 width.
+# Sits at the BACK (z 0..2), digits rise 5 mm so they "float" 3 mm above it.
+BASE_ANGLE = -11.47    # deg, descending left->right (original bar slant)
+BASE_W = 24.0          # mm, bar thickness perpendicular to its axis (original)
+BASE_TH = 2.0          # mm, base thickness in Z (original base was 2 mm)
 FONT_PATH = os.environ.get(
     "F1_YEAR_FONT", "/root/projects/f1-circuits/fonts/Formula1-Display-Black.otf")
 
@@ -119,17 +128,51 @@ def year_word(text="2027"):
     return [affinity.scale(p, xfact=f, yfact=f, origin=(0, 0)) for p in placed]
 
 
+def make_base(placed):
+    """Diagonal black bar behind the level digits (original base, adapted).
+
+    A straight bar of thickness BASE_W slanted BASE_ANGLE, centered on the digit
+    band so it slashes from the upper-left of the first digit to the lower-right
+    of the last, overlapping every digit and tying them into one solid. Length
+    spans the year width along the slant (plus a small end overhang)."""
+    b = T.line_bbox(placed)
+    w = b[2] - b[0]
+    cx, cy = (b[0] + b[2]) / 2, (b[1] + b[3]) / 2
+    th = math.radians(BASE_ANGLE)
+    length = w / math.cos(th)                     # span the year width along the slant
+    box = Polygon([(-length / 2, -BASE_W / 2), (length / 2, -BASE_W / 2),
+                   (length / 2, BASE_W / 2), (-length / 2, BASE_W / 2)])
+    bar = affinity.rotate(box, BASE_ANGLE, origin=(0, 0))
+    return affinity.translate(bar, xoff=cx, yoff=cy)
+
+
 def main():
     placed = year_word("2027")
+    base = make_base(placed)
     for idx, ch in [(0, "2"), (1, "0"), (3, "7")]:
         T.extrude([placed[idx]], 0, TH).export(OUT / f"year_2027_digit_{ch}.stl")
-    T.extrude(placed, 0, TH).export(OUT / "year_2027_combined.stl")
+    red = T.extrude(placed, 0, TH)
+    blk = T.extrude([base], 0, BASE_TH)
+    red.export(OUT / "year_2027_red.stl")
+    blk.export(OUT / "year_2027_black_base.stl")
+    comb = trimesh.boolean.union([red, blk])
+    comb.export(OUT / "year_2027_combined.stl")
     b = T.line_bbox(placed)
+    bb = base.bounds
     print(f"YEAR 2027: cap={CAP} width={b[2]-b[0]:.2f} height={b[3]-b[1]:.2f} "
-          f"aspect={(b[2]-b[0])/(b[3]-b[1]):.2f} thick={TH} font=Formula1-Display-Black")
-    T.preview([(placed, T.RED)], OUT / "year_2027_preview.png",
-              "2027 year plate - Formula1 Display Black (real font), slashed zero, cap 60mm",
-              bg="#111111", figsize=(10, 3))
+          f"thick={TH} font=Formula1-Display-Black")
+    print(f"BASE: angle={BASE_ANGLE}deg width={BASE_W}mm thick(Z)={BASE_TH}mm "
+          f"len={math.hypot(bb[2]-bb[0], bb[3]-bb[1]):.1f}mm "
+          f"bbox=({bb[2]-bb[0]:.1f} x {bb[3]-bb[1]:.1f})")
+    print(f"COMBINED: bodies={len(comb.split())} watertight={comb.is_watertight} "
+          f"z={comb.bounds[0][2]:.2f}..{comb.bounds[1][2]:.2f}")
+    # per-digit overlap with the bar (must all be > 0 to be tied together)
+    for idx, ch in enumerate("2027"):
+        ov = placed[idx].intersection(base).area
+        print(f"  digit '{ch}' base overlap = {ov:.1f} mm^2")
+    T.preview([([base], T.BLACK), (placed, T.RED)], OUT / "year_2027_preview.png",
+              "2027 - Formula1 Display Black on diagonal black base (orig -11.47deg, 24mm bar)",
+              bg="#3d3d3d", figsize=(10, 4))
     print("saved year_2027_preview.png")
 
 
