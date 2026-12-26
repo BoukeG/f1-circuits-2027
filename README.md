@@ -7,6 +7,11 @@ Bambu Lab X1 Carbon (256 mm bed) but printable on any FDM machine — the STLs a
 watertight single bodies with a flat bottom and vertical walls, so **no supports
 are needed**.
 
+The calendar-board concept + label typography are based on the original design
+[F1 Calendar – 2024 by RaKa3D on MakerWorld](https://makerworld.com/en/models/110850-f1-calendar-2024#profileId-118490)
+(CC BY-NC, personal/non-commercial use); the track ribbons themselves are
+generated independently from open geodata.
+
 This is a complete, reproducible pipeline: raw geodata in → print-ready STLs out.
 Use the pre-built models in [`out/`](out/), or regenerate everything from source.
 
