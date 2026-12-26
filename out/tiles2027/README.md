@@ -35,10 +35,11 @@ typography of RaKa3D's
   (fused to the ring).
 - **Horizontal black base** (adapted from the original "2024" base STL): a straight
   level bar **24 mm** thick, **2 mm** thick in Z, sitting at the **back** (z 0–2)
-  behind the level digits, centred on the digit band. It overlaps every digit and
-  ties them into **one** solid; the digits rise 3 mm above it so they "float" on
-  the base, like the original. (The original bar was slanted −11.47° about this same
-  centre; here it is horizontal.) Base bbox ≈ 240 × 24 mm.
+  behind the level digits, centred on the digit band. It runs from **halfway through
+  the first digit to halfway through the last** (like the original), overlapping
+  every digit and tying them into **one** solid; the digits rise 3 mm above it so
+  they "float" on the base. (The original bar was slanted −11.47° about this same
+  centre; here it is horizontal.) Base bbox ≈ 190 × 24 mm.
 
 ## Printing (Bambu X1 Carbon, AMS, 0.4 nozzle)
 

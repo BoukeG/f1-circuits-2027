@@ -137,10 +137,14 @@ def make_base(placed):
     original bar was slanted -11.47deg about this same centre; BASE_ANGLE=0 makes
     it horizontal.)"""
     b = T.line_bbox(placed)
-    w = b[2] - b[0]
-    cx, cy = (b[0] + b[2]) / 2, (b[1] + b[3]) / 2
+    # Bar runs from halfway through the FIRST digit to halfway through the LAST
+    # (like the original), not the full outer width of the year.
+    b0, b1 = placed[0].bounds, placed[-1].bounds
+    x_start = (b0[0] + b0[2]) / 2          # centre of first digit
+    x_end = (b1[0] + b1[2]) / 2            # centre of last digit
+    cx, cy = (x_start + x_end) / 2, (b[1] + b[3]) / 2
     th = math.radians(BASE_ANGLE)
-    length = w / math.cos(th)                     # span the year width along the slant
+    length = (x_end - x_start) / math.cos(th)
     box = Polygon([(-length / 2, -BASE_W / 2), (length / 2, -BASE_W / 2),
                    (length / 2, BASE_W / 2), (-length / 2, BASE_W / 2)])
     bar = affinity.rotate(box, BASE_ANGLE, origin=(0, 0))
