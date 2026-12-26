@@ -33,12 +33,13 @@ OUT.mkdir(parents=True, exist_ok=True)
 CAP = 60.0
 TH = 5.0
 SPACING = 0.10 * CAP   # gap between digits
-# Diagonal black base bar (the original "2024" base): a straight bar slanted
-# -11.47 deg behind the LEVEL digits, tying them into one solid. Same 24 mm bar
-# thickness + angle as the original; length stretched to span the 2027 width.
-# Sits at the BACK (z 0..2), digits rise 5 mm so they "float" 3 mm above it.
-BASE_ANGLE = -11.47    # deg, descending left->right (original bar slant)
-BASE_W = 24.0          # mm, bar thickness perpendicular to its axis (original)
+# Black base bar behind the LEVEL digits, tying them into one solid. The original
+# "2024" bar was slanted -11.47deg, but its average height is the digit vertical
+# centre -- so the horizontal version is a straight level bar centred on the digit
+# band. Same 24 mm thickness as the original; length spans the 2027 width. Sits at
+# the BACK (z 0..2); the 5 mm digits rise 3 mm above it so they "float" on it.
+BASE_ANGLE = 0.0       # deg, horizontal (level bar behind the digits)
+BASE_W = 24.0          # mm, bar thickness (original bar thickness)
 BASE_TH = 2.0          # mm, base thickness in Z (original base was 2 mm)
 FONT_PATH = os.environ.get(
     "F1_YEAR_FONT", "/root/projects/f1-circuits/fonts/Formula1-Display-Black.otf")
@@ -129,12 +130,12 @@ def year_word(text="2027"):
 
 
 def make_base(placed):
-    """Diagonal black bar behind the level digits (original base, adapted).
+    """Horizontal black bar behind the level digits (original base, de-slanted).
 
-    A straight bar of thickness BASE_W slanted BASE_ANGLE, centered on the digit
-    band so it slashes from the upper-left of the first digit to the lower-right
-    of the last, overlapping every digit and tying them into one solid. Length
-    spans the year width along the slant (plus a small end overhang)."""
+    A straight level bar of thickness BASE_W centred on the digit band, spanning
+    the year width, overlapping every digit and tying them into one solid. (The
+    original bar was slanted -11.47deg about this same centre; BASE_ANGLE=0 makes
+    it horizontal.)"""
     b = T.line_bbox(placed)
     w = b[2] - b[0]
     cx, cy = (b[0] + b[2]) / 2, (b[1] + b[3]) / 2
@@ -171,7 +172,7 @@ def main():
         ov = placed[idx].intersection(base).area
         print(f"  digit '{ch}' base overlap = {ov:.1f} mm^2")
     T.preview([([base], T.BLACK), (placed, T.RED)], OUT / "year_2027_preview.png",
-              "2027 - Formula1 Display Black on diagonal black base (orig -11.47deg, 24mm bar)",
+              "2027 - Formula1 Display Black on horizontal black base (24mm bar, centred)",
               bg="#3d3d3d", figsize=(10, 4))
     print("saved year_2027_preview.png")
 

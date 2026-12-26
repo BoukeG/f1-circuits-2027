@@ -89,7 +89,7 @@ typography of RaKa3D's F1 Calendar 2024 board:
   [`out/dates/README.md`](out/dates/README.md) and `out/dates/band_check.png`.
 - **"2027" year plate** — [`out/tiles2027/`](out/tiles2027/): red, slashed zero,
   cap 60 mm (~240 mm wide), rendered from the real Formula1 Display Black font, on
-  a diagonal black base bar (adapted from the original "2024" base) tying the
+  a horizontal black base bar (adapted from the original "2024" base) tying the
   digits into one solid. See [`out/tiles2027/README.md`](out/tiles2027/README.md).
 - Regenerate with `make tiles` (→ `out/dates/`) / `make year` (→ `out/tiles2027/`,
   needs the proprietary font supplied locally).
